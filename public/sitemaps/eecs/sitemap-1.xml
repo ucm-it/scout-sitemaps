@@ -43,6 +43,9 @@
     <loc>https://eecs.ucmerced.edu/jobs</loc>
   </url>
   <url>
+    <loc>https://eecs.ucmerced.edu/contact-0</loc>
+  </url>
+  <url>
     <loc>https://eecs.ucmerced.edu/content/shijia-pan</loc>
   </url>
   <url>
@@ -53,9 +56,6 @@
   </url>
   <url>
     <loc>https://eecs.ucmerced.edu/contact-us</loc>
-  </url>
-  <url>
-    <loc>https://eecs.ucmerced.edu/contact-0</loc>
   </url>
   <url>
     <loc>https://eecs.ucmerced.edu/sites/eecs.ucmerced.edu/files/documents/2023.04.19_eecs_policiesandprocedures_clean.pdf</loc>
@@ -250,10 +250,10 @@
     <loc>https://eecs.ucmerced.edu/content/haolin-liang</loc>
   </url>
   <url>
-    <loc>https://eecs.ucmerced.edu/content/chieh-lin</loc>
+    <loc>https://eecs.ucmerced.edu/content/mao-lin</loc>
   </url>
   <url>
-    <loc>https://eecs.ucmerced.edu/content/mao-lin</loc>
+    <loc>https://eecs.ucmerced.edu/content/chieh-lin</loc>
   </url>
   <url>
     <loc>https://eecs.ucmerced.edu/content/jiawen-liu</loc>
@@ -277,10 +277,10 @@
     <loc>https://eecs.ucmerced.edu/content/laxmi-pandey</loc>
   </url>
   <url>
-    <loc>https://eecs.ucmerced.edu/content/mohammad-partohaghighi-0</loc>
+    <loc>https://eecs.ucmerced.edu/content/mohammad-partohaghighi</loc>
   </url>
   <url>
-    <loc>https://eecs.ucmerced.edu/content/mohammad-partohaghighi</loc>
+    <loc>https://eecs.ucmerced.edu/content/mohammad-partohaghighi-0</loc>
   </url>
   <url>
     <loc>https://eecs.ucmerced.edu/content/aditya-petety</loc>
@@ -346,6 +346,9 @@
     <loc>https://eecs.ucmerced.edu/content/dong-xu</loc>
   </url>
   <url>
+    <loc>https://eecs.ucmerced.edu/content/shuangyan-yang</loc>
+  </url>
+  <url>
     <loc>https://eecs.ucmerced.edu/content/kang-yang</loc>
   </url>
   <url>
@@ -353,9 +356,6 @@
   </url>
   <url>
     <loc>https://eecs.ucmerced.edu/content/yuanzhou-yang</loc>
-  </url>
-  <url>
-    <loc>https://eecs.ucmerced.edu/content/shuangyan-yang</loc>
   </url>
   <url>
     <loc>https://eecs.ucmerced.edu/content/chun-han-yao</loc>

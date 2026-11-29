@@ -754,7 +754,7 @@
     <loc>https://hsri.ucmerced.edu/news?page=8</loc>
   </url>
   <url>
-    <loc>https://hsri.ucmerced.edu/news?page=33</loc>
+    <loc>https://hsri.ucmerced.edu/news?page=34</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/contact-us</loc>
@@ -904,10 +904,7 @@
     <loc>https://hsri.ucmerced.edu/news?page=12</loc>
   </url>
   <url>
-    <loc>https://hsri.ucmerced.edu/news?page=32</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/news?page=25</loc>
+    <loc>https://hsri.ucmerced.edu/news?page=33</loc>
   </url>
   <url>
     <loc>https://hsri.ucmerced.edu/news?page=26</loc>
@@ -926,6 +923,9 @@
   </url>
   <url>
     <loc>https://hsri.ucmerced.edu/news?page=31</loc>
+  </url>
+  <url>
+    <loc>https://hsri.ucmerced.edu/news?page=32</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/</loc>
@@ -1051,6 +1051,9 @@
     <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/event/documents/2014_valleyfeverseries_hboroemail.pdf</loc>
   </url>
   <url>
+    <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/event/documents/2014_valleyfeverseries_hboroprint.pdf</loc>
+  </url>
+  <url>
     <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/event/documents/2014_valleyfeverseries_alaueremail.pdf</loc>
   </url>
   <url>
@@ -1108,16 +1111,16 @@
     <loc>https://hsri.ucmerced.edu/news?page=16</loc>
   </url>
   <url>
-    <loc>https://hsri.ucmerced.edu/news?page=24</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/news?page=21</loc>
+    <loc>https://hsri.ucmerced.edu/news?page=25</loc>
   </url>
   <url>
     <loc>https://hsri.ucmerced.edu/news?page=22</loc>
   </url>
   <url>
     <loc>https://hsri.ucmerced.edu/news?page=23</loc>
+  </url>
+  <url>
+    <loc>https://hsri.ucmerced.edu/news?page=24</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/news?page=1</loc>
@@ -1144,7 +1147,7 @@
     <loc>http://hsri.ucmerced.edu/news?page=8</loc>
   </url>
   <url>
-    <loc>http://hsri.ucmerced.edu/news?page=33</loc>
+    <loc>http://hsri.ucmerced.edu/news?page=34</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/events/2019-valley-fever-summit</loc>
@@ -1291,6 +1294,9 @@
     <loc>https://hsri.ucmerced.edu/news?page=20</loc>
   </url>
   <url>
+    <loc>https://hsri.ucmerced.edu/news?page=21</loc>
+  </url>
+  <url>
     <loc>http://hsri.ucmerced.edu/news?page=9</loc>
   </url>
   <url>
@@ -1303,10 +1309,7 @@
     <loc>http://hsri.ucmerced.edu/news?page=12</loc>
   </url>
   <url>
-    <loc>http://hsri.ucmerced.edu/news?page=32</loc>
-  </url>
-  <url>
-    <loc>http://hsri.ucmerced.edu/news?page=25</loc>
+    <loc>http://hsri.ucmerced.edu/news?page=33</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/news?page=26</loc>
@@ -1327,6 +1330,9 @@
     <loc>http://hsri.ucmerced.edu/news?page=31</loc>
   </url>
   <url>
+    <loc>http://hsri.ucmerced.edu/news?page=32</loc>
+  </url>
+  <url>
     <loc>http://hsri.ucmerced.edu/events/campus-announcements</loc>
   </url>
   <url>
@@ -1340,9 +1346,6 @@
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/events/engineering</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/event/documents/2014_valleyfeverseries_hboroprint.pdf</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/events/community-outreach</loc>
@@ -1360,16 +1363,16 @@
     <loc>http://hsri.ucmerced.edu/news?page=16</loc>
   </url>
   <url>
-    <loc>http://hsri.ucmerced.edu/news?page=24</loc>
-  </url>
-  <url>
-    <loc>http://hsri.ucmerced.edu/news?page=21</loc>
+    <loc>http://hsri.ucmerced.edu/news?page=25</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/news?page=22</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/news?page=23</loc>
+  </url>
+  <url>
+    <loc>http://hsri.ucmerced.edu/news?page=24</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/taxonomy/term/4/feed</loc>
@@ -1400,5 +1403,8 @@
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/news?page=20</loc>
+  </url>
+  <url>
+    <loc>http://hsri.ucmerced.edu/news?page=21</loc>
   </url>
 </urlset>

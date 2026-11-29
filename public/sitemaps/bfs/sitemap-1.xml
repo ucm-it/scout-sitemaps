@@ -100,6 +100,9 @@
     <loc>https://bfs.ucmerced.edu/departments/treasury-disbursements-cashiering/ap-disbursements/payment-requests/payments-students</loc>
   </url>
   <url>
+    <loc>https://bfs.ucmerced.edu/departments/tax-services/ca-software-sales-use-tax</loc>
+  </url>
+  <url>
     <loc>https://bfs.ucmerced.edu/departments/tax-services/form-1042-s-tax-withholding-us-nonresidents</loc>
   </url>
   <url>
@@ -121,7 +124,7 @@
     <loc>https://bfs.ucmerced.edu/our-services/accounts-payable-tax-payment-services/tax-services/uc-merced-foundation-form-990s</loc>
   </url>
   <url>
-    <loc>https://bfs.ucmerced.edu/departments/tax-services/unrelated-business-income-tax</loc>
+    <loc>https://bfs.ucmerced.edu/our-services/accounts-payable-tax-payment-services/tax-services/unrelated-business-income-tax</loc>
   </url>
   <url>
     <loc>https://bfs.ucmerced.edu/our-services/accounts-payable-tax-payment-services/payment-services/gift-card-purchases-and</loc>

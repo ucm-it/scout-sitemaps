@@ -28,6 +28,9 @@
     <loc>https://cec.ucmerced.edu/required-service-forms</loc>
   </url>
   <url>
+    <loc>https://cec.ucmerced.edu/pathways</loc>
+  </url>
+  <url>
     <loc>https://cec.ucmerced.edu/students/student-collaborations</loc>
   </url>
   <url>
@@ -83,9 +86,6 @@
   </url>
   <url>
     <loc>https://cec.ucmerced.edu/staff</loc>
-  </url>
-  <url>
-    <loc>https://cec.ucmerced.edu/pathways</loc>
   </url>
   <url>
     <loc>https://cec.ucmerced.edu/events/campus-garden-harvest-29</loc>
@@ -700,10 +700,10 @@
     <loc>https://cec.ucmerced.edu/events/grill-and-give-bcb-business-society-dsp-and-bsu</loc>
   </url>
   <url>
-    <loc>https://cec.ucmerced.edu/events/merced-field-honor-volunteer-opportunities</loc>
+    <loc>https://cec.ucmerced.edu/events/campus-garden-workday-8</loc>
   </url>
   <url>
-    <loc>https://cec.ucmerced.edu/events/campus-garden-workday-8</loc>
+    <loc>https://cec.ucmerced.edu/events/merced-field-honor-volunteer-opportunities</loc>
   </url>
   <url>
     <loc>https://cec.ucmerced.edu/events/november-psas-0</loc>
@@ -1156,10 +1156,10 @@
     <loc>https://cec.ucmerced.edu/events/usda-food-distribution-21</loc>
   </url>
   <url>
-    <loc>https://cec.ucmerced.edu/events/campus-garden-25</loc>
+    <loc>https://cec.ucmerced.edu/tree_planting_sp25</loc>
   </url>
   <url>
-    <loc>https://cec.ucmerced.edu/tree_planting_sp25</loc>
+    <loc>https://cec.ucmerced.edu/events/campus-garden-25</loc>
   </url>
   <url>
     <loc>https://cec.ucmerced.edu/events/2025-junior-olympics-track-and-field-meet-0</loc>
