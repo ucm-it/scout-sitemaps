@@ -136,6 +136,9 @@
     <loc>https://hire.ucmerced.edu/employers/resources</loc>
   </url>
   <url>
+    <loc>https://hire.ucmerced.edu/employers/corporate-partners</loc>
+  </url>
+  <url>
     <loc>https://hire.ucmerced.edu/handshake</loc>
   </url>
   <url>
@@ -146,6 +149,9 @@
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/ai-services-within-career-%E2%80%93-uc-merced</loc>
+  </url>
+  <url>
+    <loc>https://hire.ucmerced.edu/students/student-employment/interviewing</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/students/iris-booth-free-professional-portraits</loc>
@@ -181,9 +187,6 @@
     <loc>https://hire.ucmerced.edu/employers</loc>
   </url>
   <url>
-    <loc>https://hire.ucmerced.edu/students/student-employment/interviewing</loc>
-  </url>
-  <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/career_strategies_for_freshmen_and_sophomores_spr2026.pdf</loc>
   </url>
   <url>
@@ -194,9 +197,6 @@
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/building_your_internship_resume_spr_2026.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/rco_initiative_career_connect_2.pdf</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/student_advisory_board_guidelines.pdf</loc>
@@ -256,10 +256,10 @@
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/anthropology_career_guide.pdf</loc>
   </url>
   <url>
-    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/economic_business_management_career_guide.pdf</loc>
+    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/business_administration_career_guide.pdf</loc>
   </url>
   <url>
-    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/business_administration_career_guide.pdf</loc>
+    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/economic_business_management_career_guide.pdf</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/cognitive_sciences_career_guide.pdf</loc>
@@ -298,16 +298,19 @@
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/public_health_career_guides.pdf</loc>
   </url>
   <url>
-    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/sociology_career_guide.pdf</loc>
+    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/science_technology_and_ethics_career_guide.pdf</loc>
   </url>
   <url>
-    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/science_technology_and_ethics_career_guide.pdf</loc>
+    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/sociology_career_guide.pdf</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/documents/writingliterature_and_languages_career_guide.pdf</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/informational_interview_guide_spr2026_1.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hire.ucmerced.edu/strengths</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/career_values_assessment_0.pdf</loc>
@@ -364,19 +367,10 @@
     <loc>https://hire.ucmerced.edu/engr/your-career/career-readiness</loc>
   </url>
   <url>
-    <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/uc_investments_academy_fall_2025.pdf</loc>
-  </url>
-  <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/business_management_economics_career_guide_0.pdf</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/informational_interview_guide_spr2026_2.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hire.ucmerced.edu/employers/posting-positions</loc>
-  </url>
-  <url>
-    <loc>https://hire.ucmerced.edu/employers/corporate-partners</loc>
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/tips_for_a_successful_interview_spr2026.pdf</loc>
@@ -392,5 +386,17 @@
   </url>
   <url>
     <loc>https://hire.ucmerced.edu/sites/g/files/ufvvjh1016/f/page/documents/informational_interview_guide_spr2026_3.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hire.ucmerced.edu/employers/posting-positions</loc>
+  </url>
+  <url>
+    <loc>https://hire.ucmerced.edu/sites/hire.ucmerced.edu/files/page/documents/att53133.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hire.ucmerced.edu/sites/hire.ucmerced.edu/files/page/documents/strengths_quickrefcard_en-us_0314v5_bk_1.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hire.ucmerced.edu/sites/hire.ucmerced.edu/files/page/documents/gallup_domains_0.pdf</loc>
   </url>
 </urlset>

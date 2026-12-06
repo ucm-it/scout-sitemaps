@@ -379,6 +379,9 @@
     <loc>https://pace.ucmerced.edu/taxonomy/term/14/feed</loc>
   </url>
   <url>
+    <loc>https://pace.ucmerced.edu/content/droprefund-information</loc>
+  </url>
+  <url>
     <loc>https://pace.ucmerced.edu/content/enrollment-basics</loc>
   </url>
   <url>
@@ -386,9 +389,6 @@
   </url>
   <url>
     <loc>https://pace.ucmerced.edu/content/payment-method</loc>
-  </url>
-  <url>
-    <loc>https://pace.ucmerced.edu/content/droprefund-information</loc>
   </url>
   <url>
     <loc>https://pace.ucmerced.edu/content/course-cancellations-and-transfers</loc>

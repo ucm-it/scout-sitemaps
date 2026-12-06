@@ -91,9 +91,6 @@
     <loc>http://asucm.ucmerced.edu/form/legislation-proposal-form</loc>
   </url>
   <url>
-    <loc>https://asucm.ucmerced.edu/resources/branding</loc>
-  </url>
-  <url>
     <loc>https://asucm.ucmerced.edu/form/contact-us</loc>
   </url>
   <url>
@@ -166,6 +163,9 @@
     <loc>https://asucm.ucmerced.edu/content/eitan-ehrlich</loc>
   </url>
   <url>
+    <loc>https://asucm.ucmerced.edu/content/antonella-beteta</loc>
+  </url>
+  <url>
     <loc>https://asucm.ucmerced.edu/content/ashwin-bhat</loc>
   </url>
   <url>
@@ -175,10 +175,16 @@
     <loc>https://asucm.ucmerced.edu/content/mia-chavez</loc>
   </url>
   <url>
+    <loc>https://asucm.ucmerced.edu/content/joe-corona</loc>
+  </url>
+  <url>
     <loc>https://asucm.ucmerced.edu/content/andrea-parada</loc>
   </url>
   <url>
     <loc>https://asucm.ucmerced.edu/content/alexus-tamez</loc>
+  </url>
+  <url>
+    <loc>https://asucm.ucmerced.edu/content/jocelyn-uribe-velazuez</loc>
   </url>
   <url>
     <loc>https://asucm.ucmerced.edu/content/chance-zucco</loc>
@@ -262,9 +268,6 @@
     <loc>http://asucm.ucmerced.edu/resources/forms/early-rco-event-budget-breakdown</loc>
   </url>
   <url>
-    <loc>http://asucm.ucmerced.edu/resources/branding</loc>
-  </url>
-  <url>
     <loc>http://asucm.ucmerced.edu/form/contact-us</loc>
   </url>
   <url>
@@ -290,6 +293,9 @@
   </url>
   <url>
     <loc>http://asucm.ucmerced.edu/content/stephanie-madrigal</loc>
+  </url>
+  <url>
+    <loc>http://asucm.ucmerced.edu/content/jocelyn-uribe-velazuez</loc>
   </url>
   <url>
     <loc>http://asucm.ucmerced.edu/contact-us</loc>
@@ -319,6 +325,9 @@
     <loc>http://asucm.ucmerced.edu/content/eitan-ehrlich</loc>
   </url>
   <url>
+    <loc>http://asucm.ucmerced.edu/content/antonella-beteta</loc>
+  </url>
+  <url>
     <loc>http://asucm.ucmerced.edu/content/ashwin-bhat</loc>
   </url>
   <url>
@@ -326,6 +335,9 @@
   </url>
   <url>
     <loc>http://asucm.ucmerced.edu/content/mia-chavez</loc>
+  </url>
+  <url>
+    <loc>http://asucm.ucmerced.edu/content/joe-corona</loc>
   </url>
   <url>
     <loc>http://asucm.ucmerced.edu/content/andrea-parada</loc>

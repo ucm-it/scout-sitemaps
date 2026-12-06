@@ -142,9 +142,6 @@
     <loc>https://honors.ucmerced.edu/content/manuel-duenas-garcia</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/content/christina-torres</loc>
-  </url>
-  <url>
     <loc>https://honors.ucmerced.edu/content/karl-ryavec</loc>
   </url>
   <url>
@@ -385,6 +382,9 @@
     <loc>https://honors.ucmerced.edu/content/adeyemi-adebiyi</loc>
   </url>
   <url>
+    <loc>https://honors.ucmerced.edu/content/marco-alcocer</loc>
+  </url>
+  <url>
     <loc>https://honors.ucmerced.edu/content/cesar-alvarado</loc>
   </url>
   <url>
@@ -395,6 +395,9 @@
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/content/ryan-baxter</loc>
+  </url>
+  <url>
+    <loc>https://honors.ucmerced.edu/content/gregory-burnett</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/content/yangquan-chen</loc>
@@ -412,10 +415,22 @@
     <loc>https://honors.ucmerced.edu/content/sarah-depaoli</loc>
   </url>
   <url>
+    <loc>https://honors.ucmerced.edu/content/gerardo-diaz</loc>
+  </url>
+  <url>
     <loc>https://honors.ucmerced.edu/content/kamal-dulai</loc>
   </url>
   <url>
+    <loc>https://honors.ucmerced.edu/content/xuecia-ge</loc>
+  </url>
+  <url>
     <loc>https://honors.ucmerced.edu/content/paul-gibbons</loc>
+  </url>
+  <url>
+    <loc>https://honors.ucmerced.edu/content/ross-greer</loc>
+  </url>
+  <url>
+    <loc>https://honors.ucmerced.edu/content/jennifer-hahn</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/content/linda-hirst</loc>
@@ -428,6 +443,9 @@
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/content/edward-kolodka</loc>
+  </url>
+  <url>
+    <loc>https://honors.ucmerced.edu/content/tea-lempiala</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/content/patricia-liwang</loc>
@@ -449,6 +467,12 @@
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/content/aurora-pribram-jones</loc>
+  </url>
+  <url>
+    <loc>https://honors.ucmerced.edu/content/steven-seltzer</loc>
+  </url>
+  <url>
+    <loc>https://honors.ucmerced.edu/content/yehuda-sharim</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/content/somnath-sinha-0</loc>
@@ -646,10 +670,10 @@
     <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-opportunities-and-overview-community-engagement-0</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-opportunities-and-overview-community-engagement-center</loc>
+    <loc>https://honors.ucmerced.edu/events/last-day-adddrop-courses</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/last-day-adddrop-courses</loc>
+    <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-opportunities-and-overview-community-engagement-center</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-orientation-inclusion-presented-division-equity</loc>
@@ -667,10 +691,10 @@
     <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-meeting-foundations-university-honors-program-your-guide-success</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/bobcat-compass</loc>
+    <loc>https://honors.ucmerced.edu/events/fall-instruction-begins</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/fall-instruction-begins</loc>
+    <loc>https://honors.ucmerced.edu/events/bobcat-compass</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/events/university-honors-program-fall-2026-welcome-dinner</loc>
@@ -1036,6 +1060,9 @@
     <loc>http://honors.ucmerced.edu/content/adeyemi-adebiyi</loc>
   </url>
   <url>
+    <loc>http://honors.ucmerced.edu/content/marco-alcocer</loc>
+  </url>
+  <url>
     <loc>http://honors.ucmerced.edu/content/cesar-alvarado</loc>
   </url>
   <url>
@@ -1073,6 +1100,9 @@
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/john-bultena</loc>
+  </url>
+  <url>
+    <loc>http://honors.ucmerced.edu/content/gregory-burnett</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/jeffrey-butler</loc>
@@ -1123,6 +1153,9 @@
     <loc>http://honors.ucmerced.edu/content/heather-devrick</loc>
   </url>
   <url>
+    <loc>http://honors.ucmerced.edu/content/gerardo-diaz</loc>
+  </url>
+  <url>
     <loc>http://honors.ucmerced.edu/content/manuel-duenas-garcia</loc>
   </url>
   <url>
@@ -1136,6 +1169,9 @@
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/humberto-garcia</loc>
+  </url>
+  <url>
+    <loc>http://honors.ucmerced.edu/content/xuecia-ge</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/teamrat-ghezzehei</loc>
@@ -1156,7 +1192,13 @@
     <loc>http://honors.ucmerced.edu/content/rowena-gray</loc>
   </url>
   <url>
+    <loc>http://honors.ucmerced.edu/content/ross-greer</loc>
+  </url>
+  <url>
     <loc>http://honors.ucmerced.edu/content/alejandro-gutierrez-sanchez</loc>
+  </url>
+  <url>
+    <loc>http://honors.ucmerced.edu/content/jennifer-hahn</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/erin-hestir</loc>
@@ -1211,6 +1253,9 @@
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/yue-lei</loc>
+  </url>
+  <url>
+    <loc>http://honors.ucmerced.edu/content/tea-lempiala</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/valerie-leppert</loc>
@@ -1300,10 +1345,16 @@
     <loc>http://honors.ucmerced.edu/content/beth-scaffidi</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/somnath-sinha-0</loc>
+    <loc>http://honors.ucmerced.edu/content/steven-seltzer</loc>
+  </url>
+  <url>
+    <loc>http://honors.ucmerced.edu/content/yehuda-sharim</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/somnath-sinha</loc>
+  </url>
+  <url>
+    <loc>http://honors.ucmerced.edu/content/somnath-sinha-0</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/paul-smaldino</loc>
@@ -1318,13 +1369,10 @@
     <loc>http://honors.ucmerced.edu/content/shahar-sukenik</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/keith-thompson</loc>
-  </url>
-  <url>
     <loc>http://honors.ucmerced.edu/content/daniel-thompson</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/christina-torres</loc>
+    <loc>http://honors.ucmerced.edu/content/keith-thompson</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/tommy-tran</loc>
@@ -1351,10 +1399,10 @@
     <loc>http://honors.ucmerced.edu/content/frederick-wolf</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/yiran-xu</loc>
+    <loc>http://honors.ucmerced.edu/content/jing-xu</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/jing-xu</loc>
+    <loc>http://honors.ucmerced.edu/content/yiran-xu</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/jeffrey-yoshimi</loc>

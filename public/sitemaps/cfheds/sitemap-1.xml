@@ -19,9 +19,6 @@
     <loc>https://cfheds.ucmerced.edu/press</loc>
   </url>
   <url>
-    <loc>https://cfheds.ucmerced.edu/publications</loc>
-  </url>
-  <url>
     <loc>https://cfheds.ucmerced.edu/resources</loc>
   </url>
   <url>
@@ -29,6 +26,9 @@
   </url>
   <url>
     <loc>https://cfheds.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://cfheds.ucmerced.edu/publications</loc>
   </url>
   <url>
     <loc>https://cfheds.ucmerced.edu/sites/cfheds.ucmerced.edu/files/page/documents/cfheds_fact_sheetf.pdf</loc>
