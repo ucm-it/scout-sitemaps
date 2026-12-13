@@ -19,9 +19,6 @@
     <loc>https://sustainability.ucmerced.edu/about-us/bonnie-reiss-fellows</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/about-us/bonnie-reiss-fellows/previous-fellows</loc>
-  </url>
-  <url>
     <loc>https://sustainability.ucmerced.edu/accomplishments</loc>
   </url>
   <url>
@@ -76,7 +73,7 @@
     <loc>https://sustainability.ucmerced.edu/academics/faculty-highlights/faculty-school</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/facs</loc>
+    <loc>https://sustainability.ucmerced.edu/academics/facs</loc>
   </url>
   <url>
     <loc>https://sustainability.ucmerced.edu/facs/history</loc>
@@ -184,7 +181,7 @@
     <loc>https://sustainability.ucmerced.edu/events/event-archive</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/events/event-archive/2026-earth-day-festival</loc>
+    <loc>https://sustainability.ucmerced.edu/events/earth-day</loc>
   </url>
   <url>
     <loc>https://sustainability.ucmerced.edu/events/event-archive/2026-climate-action-town-hall</loc>
@@ -227,6 +224,9 @@
   </url>
   <url>
     <loc>https://sustainability.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://sustainability.ucmerced.edu/about-us/bonnie-reiss-fellows/previous-fellows</loc>
   </url>
   <url>
     <loc>https://sustainability.ucmerced.edu/sites/g/files/ufvvjh1806/f/page/documents/decarbonization_survey_report_1_.pdf</loc>
@@ -340,7 +340,7 @@
     <loc>https://sustainability.ucmerced.edu/events/master-gardeners-drip-irrigation-workshop</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/events/earth-day</loc>
+    <loc>https://sustainability.ucmerced.edu/events/earth-day-2022</loc>
   </url>
   <url>
     <loc>https://sustainability.ucmerced.edu/events/rwa-earth-day-event</loc>
@@ -481,10 +481,10 @@
     <loc>https://sustainability.ucmerced.edu/events/world-animal-day</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/events/tour-ceres-high-school</loc>
+    <loc>https://sustainability.ucmerced.edu/events/charrette-utility-master-plan</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/events/charrette-utility-master-plan</loc>
+    <loc>https://sustainability.ucmerced.edu/events/tour-ceres-high-school</loc>
   </url>
   <url>
     <loc>https://sustainability.ucmerced.edu/events/world-habitat-day</loc>
@@ -760,10 +760,10 @@
     <loc>https://sustainability.ucmerced.edu/events/campus-garden-volunteering</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/events/earth-day-celebration</loc>
+    <loc>https://sustainability.ucmerced.edu/events/sustainability-tabling</loc>
   </url>
   <url>
-    <loc>https://sustainability.ucmerced.edu/events/sustainability-tabling</loc>
+    <loc>https://sustainability.ucmerced.edu/events/earth-day-celebration</loc>
   </url>
   <url>
     <loc>https://sustainability.ucmerced.edu/events/horseback-riding</loc>

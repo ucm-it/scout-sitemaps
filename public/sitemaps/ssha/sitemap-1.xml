@@ -34,9 +34,6 @@
     <loc>https://ssha.ucmerced.edu/about/events/s4-seminar-series</loc>
   </url>
   <url>
-    <loc>https://ssha.ucmerced.edu/about/events/why-arts-humanities-matter</loc>
-  </url>
-  <url>
     <loc>https://ssha.ucmerced.edu/about/ssha-spotlight</loc>
   </url>
   <url>
@@ -169,6 +166,9 @@
     <loc>https://ssha.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
+    <loc>https://ssha.ucmerced.edu/about/events/why-arts-humanities-matter</loc>
+  </url>
+  <url>
     <loc>https://ssha.ucmerced.edu/content/faustino-aguilar</loc>
   </url>
   <url>
@@ -244,10 +244,10 @@
     <loc>https://ssha.ucmerced.edu/content/sarah-miliate</loc>
   </url>
   <url>
-    <loc>https://ssha.ucmerced.edu/content/sandra-mora</loc>
+    <loc>https://ssha.ucmerced.edu/content/lisa-mora</loc>
   </url>
   <url>
-    <loc>https://ssha.ucmerced.edu/content/lisa-mora</loc>
+    <loc>https://ssha.ucmerced.edu/content/sandra-mora</loc>
   </url>
   <url>
     <loc>https://ssha.ucmerced.edu/content/journey-oscar</loc>
@@ -1285,10 +1285,10 @@
     <loc>http://ssha.ucmerced.edu/content/sarah-miliate</loc>
   </url>
   <url>
-    <loc>http://ssha.ucmerced.edu/content/sandra-mora</loc>
+    <loc>http://ssha.ucmerced.edu/content/lisa-mora</loc>
   </url>
   <url>
-    <loc>http://ssha.ucmerced.edu/content/lisa-mora</loc>
+    <loc>http://ssha.ucmerced.edu/content/sandra-mora</loc>
   </url>
   <url>
     <loc>http://ssha.ucmerced.edu/content/journey-oscar</loc>

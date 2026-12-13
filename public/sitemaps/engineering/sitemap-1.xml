@@ -49,9 +49,6 @@
     <loc>https://engineering.ucmerced.edu/academics/BIOE/bioengineering</loc>
   </url>
   <url>
-    <loc>https://engineering.ucmerced.edu/academics/CME/chemical-engineering</loc>
-  </url>
-  <url>
     <loc>https://engineering.ucmerced.edu/academics/CEE/civil-engineering</loc>
   </url>
   <url>
@@ -158,6 +155,9 @@
   </url>
   <url>
     <loc>https://engineering.ucmerced.edu/rss.xml</loc>
+  </url>
+  <url>
+    <loc>https://engineering.ucmerced.edu/academics/CME/chemical-engineering</loc>
   </url>
   <url>
     <loc>https://engineering.ucmerced.edu/content/tom-blair</loc>

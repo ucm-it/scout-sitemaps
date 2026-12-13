@@ -37,9 +37,6 @@
     <loc>https://taps.ucmerced.edu/transportation/policies</loc>
   </url>
   <url>
-    <loc>https://taps.ucmerced.edu/transportation/zipcar</loc>
-  </url>
-  <url>
     <loc>https://taps.ucmerced.edu/transportation/airport</loc>
   </url>
   <url>
@@ -179,6 +176,9 @@
   </url>
   <url>
     <loc>https://taps.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://taps.ucmerced.edu/transportation/zipcar</loc>
   </url>
   <url>
     <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/meeting_minutes_feb.pdf</loc>

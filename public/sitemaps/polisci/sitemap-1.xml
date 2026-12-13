@@ -37,9 +37,6 @@
     <loc>https://polisci.ucmerced.edu/undergraduate-students/living-learning-community</loc>
   </url>
   <url>
-    <loc>https://polisci.ucmerced.edu/undergraduate-students/internships</loc>
-  </url>
-  <url>
     <loc>https://polisci.ucmerced.edu/undergraduate-students/careers</loc>
   </url>
   <url>
@@ -101,6 +98,9 @@
   </url>
   <url>
     <loc>https://polisci.ucmerced.edu/rss.xml</loc>
+  </url>
+  <url>
+    <loc>https://polisci.ucmerced.edu/undergraduate-students/internships</loc>
   </url>
   <url>
     <loc>https://polisci.ucmerced.edu/content/marco-alcocer</loc>

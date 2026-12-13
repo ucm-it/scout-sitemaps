@@ -37,9 +37,6 @@
     <loc>https://dc.ucmerced.edu/projects/administrative-buildings</loc>
   </url>
   <url>
-    <loc>https://dc.ucmerced.edu/projects/academic-research-buildings/administration-building</loc>
-  </url>
-  <url>
     <loc>https://dc.ucmerced.edu/projects/administrative-buildings/downtown-campus-center</loc>
   </url>
   <url>
@@ -164,6 +161,9 @@
   </url>
   <url>
     <loc>https://dc.ucmerced.edu/rss.xml</loc>
+  </url>
+  <url>
+    <loc>https://dc.ucmerced.edu/projects/academic-research-buildings/administration-building</loc>
   </url>
   <url>
     <loc>https://dc.ucmerced.edu/sites/g/files/ufvvjh706/f/page/documents/ucm_how_to_guides.pdf</loc>

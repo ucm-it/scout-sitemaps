@@ -34,9 +34,6 @@
     <loc>https://studentinvolvement.ucmerced.edu/content/spending-club-funds</loc>
   </url>
   <url>
-    <loc>https://studentinvolvement.ucmerced.edu/content/travel-1</loc>
-  </url>
-  <url>
     <loc>https://studentinvolvement.ucmerced.edu/program-areas/business-center/business-center-training</loc>
   </url>
   <url>
@@ -77,6 +74,9 @@
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://studentinvolvement.ucmerced.edu/content/travel-1</loc>
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/content/enrique-guzman</loc>
@@ -149,12 +149,6 @@
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/sites/studentinvolvement.ucmerced.edu/files/page/documents/blank_sponsored_guest_setup_request_updated_form_4-202112111.pdf</loc>
-  </url>
-  <url>
-    <loc>https://studentinvolvement.ucmerced.edu/sites/studentinvolvement.ucmerced.edu/files/page/documents/enterprise_vehicle_rental_form.pdf</loc>
-  </url>
-  <url>
-    <loc>https://studentinvolvement.ucmerced.edu/sites/studentinvolvement.ucmerced.edu/files/page/documents/group_lodging_form_12.21.20201.pdf</loc>
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/sites/studentinvolvement.ucmerced.edu/files/page/documents/bobcat_rco_assistance_fund_rfp_final_7oct20_.pdf</loc>
@@ -547,13 +541,13 @@
     <loc>https://studentinvolvement.ucmerced.edu/events/vip-program-whats-your-media-feeding-you</loc>
   </url>
   <url>
-    <loc>https://studentinvolvement.ucmerced.edu/events/campus-tour</loc>
+    <loc>https://studentinvolvement.ucmerced.edu/events/critical-reading-electronic-age</loc>
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/events/financial-institutions-fair</loc>
   </url>
   <url>
-    <loc>https://studentinvolvement.ucmerced.edu/events/critical-reading-electronic-age</loc>
+    <loc>https://studentinvolvement.ucmerced.edu/events/campus-tour</loc>
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/events/bellevue-neighborhood-clean</loc>
@@ -583,10 +577,10 @@
     <loc>https://studentinvolvement.ucmerced.edu/events/bike-and-electronic-registration-and-ucmpds-resources</loc>
   </url>
   <url>
-    <loc>https://studentinvolvement.ucmerced.edu/events/lets-make-deal</loc>
+    <loc>https://studentinvolvement.ucmerced.edu/events/minute-win-it</loc>
   </url>
   <url>
-    <loc>https://studentinvolvement.ucmerced.edu/events/minute-win-it</loc>
+    <loc>https://studentinvolvement.ucmerced.edu/events/lets-make-deal</loc>
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/events/vip-program-project-rewind</loc>
@@ -794,5 +788,11 @@
   </url>
   <url>
     <loc>https://studentinvolvement.ucmerced.edu/node/4221</loc>
+  </url>
+  <url>
+    <loc>https://studentinvolvement.ucmerced.edu/sites/studentinvolvement.ucmerced.edu/files/page/documents/enterprise_vehicle_rental_form.pdf</loc>
+  </url>
+  <url>
+    <loc>https://studentinvolvement.ucmerced.edu/sites/studentinvolvement.ucmerced.edu/files/page/documents/group_lodging_form_12.21.20201.pdf</loc>
   </url>
 </urlset>

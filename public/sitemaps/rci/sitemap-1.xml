@@ -46,9 +46,6 @@
     <loc>https://rci.ucmerced.edu/irb/researchers/research-performed-or-other-institutionsogranizations</loc>
   </url>
   <url>
-    <loc>https://rci.ucmerced.edu/irb/researchers/research-vulnerable-populations</loc>
-  </url>
-  <url>
     <loc>https://rci.ucmerced.edu/irb/researchers/research-vulnerable-populations/research-minors</loc>
   </url>
   <url>
@@ -362,6 +359,9 @@
   </url>
   <url>
     <loc>https://rci.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://rci.ucmerced.edu/irb/researchers/research-vulnerable-populations</loc>
   </url>
   <url>
     <loc>https://rci.ucmerced.edu/sites/g/files/ufvvjh1526/f/page/documents/cayuse_iacuc_-_iacuc_researcher_manual_0.pdf</loc>

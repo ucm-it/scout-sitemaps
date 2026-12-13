@@ -55,40 +55,28 @@
     <loc>https://housing.ucmerced.edu/afro-terrace</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/node/2401</loc>
+    <loc>https://housing.ucmerced.edu/beyond-md-llc</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/aristotle</loc>
+    <loc>https://housing.ucmerced.edu/biz-entre</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/beyond_md</loc>
+    <loc>https://housing.ucmerced.edu/carson-house-llc</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/node/2311</loc>
+    <loc>https://housing.ucmerced.edu/international-llc</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/carson</loc>
+    <loc>https://housing.ucmerced.edu/next-gen-health-professionals</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/node/2291</loc>
+    <loc>https://housing.ucmerced.edu/professional-engineering-llc</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/node/2301</loc>
+    <loc>https://housing.ucmerced.edu/transfer-llc</loc>
   </url>
   <url>
-    <loc>https://housing.ucmerced.edu/LSLLC</loc>
-  </url>
-  <url>
-    <loc>https://housing.ucmerced.edu/node/2331</loc>
-  </url>
-  <url>
-    <loc>https://housing.ucmerced.edu/node/2341</loc>
-  </url>
-  <url>
-    <loc>https://housing.ucmerced.edu/node/2281</loc>
-  </url>
-  <url>
-    <loc>https://housing.ucmerced.edu/living-learning-communities/university-honors-program</loc>
+    <loc>https://housing.ucmerced.edu/university-honors-program-llc</loc>
   </url>
   <url>
     <loc>https://housing.ucmerced.edu/off-campus</loc>
@@ -175,16 +163,31 @@
     <loc>http://housing.ucmerced.edu/llc</loc>
   </url>
   <url>
-    <loc>http://housing.ucmerced.edu/aristotle</loc>
+    <loc>http://housing.ucmerced.edu/afro-terrace</loc>
   </url>
   <url>
-    <loc>http://housing.ucmerced.edu/beyond_md</loc>
+    <loc>http://housing.ucmerced.edu/beyond-md-llc</loc>
   </url>
   <url>
-    <loc>http://housing.ucmerced.edu/carson</loc>
+    <loc>http://housing.ucmerced.edu/biz-entre</loc>
   </url>
   <url>
-    <loc>http://housing.ucmerced.edu/living-learning-communities/university-honors-program</loc>
+    <loc>http://housing.ucmerced.edu/carson-house-llc</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/international-llc</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/next-gen-health-professionals</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/professional-engineering-llc</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/transfer-llc</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/university-honors-program-llc</loc>
   </url>
   <url>
     <loc>http://housing.ucmerced.edu/housing/services-amenities</loc>
@@ -209,9 +212,6 @@
   </url>
   <url>
     <loc>http://housing.ucmerced.edu/contact-us</loc>
-  </url>
-  <url>
-    <loc>https://housing.ucmerced.edu/living-learning-communities/school-natural-sciences-llc</loc>
   </url>
   <url>
     <loc>https://housing.ucmerced.edu/tour</loc>

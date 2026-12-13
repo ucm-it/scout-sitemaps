@@ -34,9 +34,6 @@
     <loc>https://merced2020.ucmerced.edu/partners</loc>
   </url>
   <url>
-    <loc>https://merced2020.ucmerced.edu/impact</loc>
-  </url>
-  <url>
     <loc>https://merced2020.ucmerced.edu/environmentalstewardship</loc>
   </url>
   <url>
@@ -203,6 +200,9 @@
   </url>
   <url>
     <loc>https://merced2020.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://merced2020.ucmerced.edu/impact</loc>
   </url>
   <url>
     <loc>https://merced2020.ucmerced.edu/sites/merced2020.ucmerced.edu/files/documents/uc_merced_change_alignment.pdf</loc>
@@ -775,10 +775,10 @@
     <loc>https://merced2020.ucmerced.edu/events/thomson-reuterspfi-awards</loc>
   </url>
   <url>
-    <loc>https://merced2020.ucmerced.edu/events/residence-hall-association</loc>
+    <loc>https://merced2020.ucmerced.edu/events/verdexchange-conference</loc>
   </url>
   <url>
-    <loc>https://merced2020.ucmerced.edu/events/verdexchange-conference</loc>
+    <loc>https://merced2020.ucmerced.edu/events/residence-hall-association</loc>
   </url>
   <url>
     <loc>https://merced2020.ucmerced.edu/events/spurhigh-speed-rail-workgroup</loc>

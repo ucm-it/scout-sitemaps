@@ -25,9 +25,6 @@
     <loc>https://advising.ucmerced.edu/student_information</loc>
   </url>
   <url>
-    <loc>https://advising.ucmerced.edu/student_information/prospective_students</loc>
-  </url>
-  <url>
     <loc>https://advising.ucmerced.edu/student-information/new-admitted-students</loc>
   </url>
   <url>
@@ -74,6 +71,9 @@
   </url>
   <url>
     <loc>https://advising.ucmerced.edu/reg-resources</loc>
+  </url>
+  <url>
+    <loc>https://advising.ucmerced.edu/student_information/prospective_students</loc>
   </url>
   <url>
     <loc>https://advising.ucmerced.edu/sites/advising.ucmerced.edu/files/documents/final_draft_campus_wide_advising_assessment_report_2013-2015.pdf</loc>

@@ -22,9 +22,6 @@
     <loc>https://admitted.ucmerced.edu/student-resources</loc>
   </url>
   <url>
-    <loc>https://admitted.ucmerced.edu/next-steps</loc>
-  </url>
-  <url>
     <loc>https://admitted.ucmerced.edu/connect</loc>
   </url>
   <url>
@@ -35,6 +32,9 @@
   </url>
   <url>
     <loc>https://admitted.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://admitted.ucmerced.edu/next-steps</loc>
   </url>
   <url>
     <loc>https://admitted.ucmerced.edu/receptions</loc>
@@ -68,5 +68,11 @@
   </url>
   <url>
     <loc>https://admitted.ucmerced.edu/register</loc>
+  </url>
+  <url>
+    <loc>https://admitted.ucmerced.edu/sites/g/files/ufvvjh326/f/documents/fall_2027_fy_conditions_of_admission_final.pdf</loc>
+  </url>
+  <url>
+    <loc>https://admitted.ucmerced.edu/sites/g/files/ufvvjh326/f/documents/fall_2027_tr_conditions_of_admission_final.pdf</loc>
   </url>
 </urlset>

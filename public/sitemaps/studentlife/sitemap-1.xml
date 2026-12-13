@@ -34,9 +34,6 @@
     <loc>https://studentlife.ucmerced.edu/content/spending-club-funds</loc>
   </url>
   <url>
-    <loc>https://studentlife.ucmerced.edu/content/travel-1</loc>
-  </url>
-  <url>
     <loc>https://studentlife.ucmerced.edu/program-areas/business-center/business-center-training</loc>
   </url>
   <url>
@@ -71,6 +68,9 @@
   </url>
   <url>
     <loc>https://studentlife.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://studentlife.ucmerced.edu/content/travel-1</loc>
   </url>
   <url>
     <loc>https://studentlife.ucmerced.edu/content/enrique-guzman</loc>
@@ -517,13 +517,13 @@
     <loc>https://studentlife.ucmerced.edu/events/vip-program-whats-your-media-feeding-you</loc>
   </url>
   <url>
-    <loc>https://studentlife.ucmerced.edu/events/campus-tour</loc>
+    <loc>https://studentlife.ucmerced.edu/events/critical-reading-electronic-age</loc>
   </url>
   <url>
     <loc>https://studentlife.ucmerced.edu/events/financial-institutions-fair</loc>
   </url>
   <url>
-    <loc>https://studentlife.ucmerced.edu/events/critical-reading-electronic-age</loc>
+    <loc>https://studentlife.ucmerced.edu/events/campus-tour</loc>
   </url>
   <url>
     <loc>https://studentlife.ucmerced.edu/events/bellevue-neighborhood-clean</loc>
@@ -553,10 +553,10 @@
     <loc>https://studentlife.ucmerced.edu/events/bike-and-electronic-registration-and-ucmpds-resources</loc>
   </url>
   <url>
-    <loc>https://studentlife.ucmerced.edu/events/lets-make-deal</loc>
+    <loc>https://studentlife.ucmerced.edu/events/minute-win-it</loc>
   </url>
   <url>
-    <loc>https://studentlife.ucmerced.edu/events/minute-win-it</loc>
+    <loc>https://studentlife.ucmerced.edu/events/lets-make-deal</loc>
   </url>
   <url>
     <loc>https://studentlife.ucmerced.edu/events/vip-program-project-rewind</loc>
@@ -1234,13 +1234,13 @@
     <loc>http://studentlife.ucmerced.edu/events/vip-program-whats-your-media-feeding-you</loc>
   </url>
   <url>
-    <loc>http://studentlife.ucmerced.edu/events/campus-tour</loc>
+    <loc>http://studentlife.ucmerced.edu/events/critical-reading-electronic-age</loc>
   </url>
   <url>
     <loc>http://studentlife.ucmerced.edu/events/financial-institutions-fair</loc>
   </url>
   <url>
-    <loc>http://studentlife.ucmerced.edu/events/critical-reading-electronic-age</loc>
+    <loc>http://studentlife.ucmerced.edu/events/campus-tour</loc>
   </url>
   <url>
     <loc>http://studentlife.ucmerced.edu/events/bellevue-neighborhood-clean</loc>
@@ -1270,10 +1270,10 @@
     <loc>http://studentlife.ucmerced.edu/events/bike-and-electronic-registration-and-ucmpds-resources</loc>
   </url>
   <url>
-    <loc>http://studentlife.ucmerced.edu/events/lets-make-deal</loc>
+    <loc>http://studentlife.ucmerced.edu/events/minute-win-it</loc>
   </url>
   <url>
-    <loc>http://studentlife.ucmerced.edu/events/minute-win-it</loc>
+    <loc>http://studentlife.ucmerced.edu/events/lets-make-deal</loc>
   </url>
   <url>
     <loc>http://studentlife.ucmerced.edu/events/vip-program-project-rewind</loc>

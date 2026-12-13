@@ -13,9 +13,6 @@
     <loc>https://mentoring.ucmerced.edu/home/mentees/mentee-orientation</loc>
   </url>
   <url>
-    <loc>https://mentoring.ucmerced.edu/home/mentees/mentee-calendar</loc>
-  </url>
-  <url>
     <loc>https://mentoring.ucmerced.edu/home/mentees/links-mentees</loc>
   </url>
   <url>
@@ -77,6 +74,9 @@
   </url>
   <url>
     <loc>https://mentoring.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://mentoring.ucmerced.edu/home/mentees/mentee-calendar</loc>
   </url>
   <url>
     <loc>http://mentoring.ucmerced.edu</loc>

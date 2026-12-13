@@ -67,6 +67,9 @@
     <loc>https://naturalsciences.ucmerced.edu/news</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/resources</loc>
   </url>
   <url>
@@ -85,7 +88,7 @@
     <loc>https://naturalsciences.ucmerced.edu/contact-us</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events</loc>
+    <loc>https://naturalsciences.ucmerced.edu/LongRangePlan</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/about/faculty/faculty-awards-fellowships</loc>
@@ -200,102 +203,6 @@
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/news?page=104</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/spring-2020-stem-leaf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/fall-2020-stem-leaf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/welcome-new-sns-faculty</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/clarissa-nobile-asmeret-asefaw-berhe-honored-sns-endowed-chairs</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-2</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/meet-2019-2020-school-natural-sciences-leadership-council</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/giving-back-next-generation</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/sns-staff-spotlight-joyce-yowell-research-administrator</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/summer-stem-outreach-programs</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/jessica-blois-named-faculty-director-uc-merceds-natural-reserves-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/introducing-school-natural-sciences-new-living-learning-communities-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/outstanding-student-awards-2</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/grad-student-words-wisdom-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-4</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/undergraduate-words-wisdom-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-3</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/outstanding-student-awards-1</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/alumni-advice-class-2019-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/promoting-inclusion-science-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/alumni-words-wisdom-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/sns-staff-spotlight-vanessa-ortega-front-desk-specialist-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-5</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/welcome-new-faculty-1</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/remembering-dr-jinah-choi-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/mark-your-calendars-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/school-natural-sciences-t-shirts-motivate-youngsters-afar-pursue-their-college-dreams-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/helping-undergraduates-answer-eternal-questionnow-what-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/living-learning-school-natural-sciences-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/uc-merced-faculty-students-support-merced-city-school-district%E2%80%99s-steam-center-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/outstanding-student-awards-2018-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/content/radiobio-podcast-all-about-biology-molecules-ecosystems-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/page/images/campus_map.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/new-year-holiday-sns-deans-suite-closed-0</loc>
@@ -841,16 +748,16 @@
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-40</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-41</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-43</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-39</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-41</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-62</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-39</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-40</loc>
@@ -865,10 +772,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-38</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-41</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-39</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-39</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-41</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-60</loc>
@@ -880,10 +787,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-38</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-59</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-36</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-36</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-59</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/premed-prehealth-public-health-meetup-series-ucsf-fresno-heal</loc>
@@ -898,37 +805,37 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-40</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-58</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-35</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-35</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-58</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/premed-prehealth-public-health-meetup-series-valley-childrens-hospital</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-36</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-39</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-34</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-36</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-57</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-35</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-34</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-38</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-33</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-35</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-56</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-33</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/uc-merced-stem-career-internship-fair-spring-2021</loc>
@@ -940,10 +847,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/uc-merced-career-internship-fair-spring-2021</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-37</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-34</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-34</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-37</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-55</loc>
@@ -967,10 +874,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-36</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/professional-development-virtual-workshop-entrepreneurship</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/uc-merced-environmental-summit-hosted-natural-resources-defense-council</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/uc-merced-environmental-summit-hosted-natural-resources-defense-council</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/professional-development-virtual-workshop-entrepreneurship</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-54</loc>
@@ -1000,10 +907,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-34</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-52</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-30</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-30</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-52</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-33</loc>
@@ -1012,10 +919,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-33</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-29</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-51</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-51</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-29</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-32</loc>
@@ -1030,10 +937,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-50</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/closing-whats-next-uroc-take-me-doctorate</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-31</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-31</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/closing-whats-next-uroc-take-me-doctorate</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-27</loc>
@@ -1072,10 +979,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-47</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-28</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/alumni-session-uroc-take-me-doctorate-0</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/alumni-session-uroc-take-me-doctorate-0</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-28</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-24</loc>
@@ -1090,10 +997,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ucm-grad-uroc-scholar-intercohort-mixer-uroc-take-me-doctorate</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-27</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/graduate-admissions-uroc-take-me-doctorate</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/graduate-admissions-uroc-take-me-doctorate</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-27</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-23</loc>
@@ -1102,10 +1009,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-27</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/uroc-h-alumni-session-uroc-take-me-doctorate</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-26</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-26</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/uroc-h-alumni-session-uroc-take-me-doctorate</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-22</loc>
@@ -1159,10 +1066,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/alumni-session-uroc-take-me-doctorate</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-23</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/cv-workshop-uroc-take-me-doctorate</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/cv-workshop-uroc-take-me-doctorate</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-23</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-19</loc>
@@ -1201,10 +1108,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/pre-med-pre-health-public-health-career-meet-series-central-valley-health-network</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/intro-grad-school-uroc-take-me-doctorate</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-21</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-21</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/intro-grad-school-uroc-take-me-doctorate</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-17</loc>
@@ -1243,19 +1150,19 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-19</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-38</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/microsoft-teams-training-modernize-your-day-microsoft-teams-4</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/microsoft-teams-training-modernize-your-day-microsoft-teams-4</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-38</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/microsoft-teams-training-modernize-your-day-microsoft-teams-3</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/microsoft-teams-training-modernize-your-day-microsoft-teams-2</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/pre-med-pre-health-public-health-career-meet-series-introductions-meet-your-career-specialist</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/pre-med-pre-health-public-health-career-meet-series-introductions-meet-your-career-specialist</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/microsoft-teams-training-modernize-your-day-microsoft-teams-2</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/microsoft-teams-training-modernize-your-day-microsoft-teams-1</loc>
@@ -1312,10 +1219,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/bobcats-training-webinar-session-do-plants-have-arms-grades-k-5</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/hands-circuit-theory-discover-world-inside-machine-9th-12th-grade</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/csi-rookie-academy-who-dunnit-5th-8th-grade</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/csi-rookie-academy-who-dunnit-5th-8th-grade</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/hands-circuit-theory-discover-world-inside-machine-9th-12th-grade</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/stem-webinar-session-insights-beyond-grave</loc>
@@ -1348,10 +1255,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-17</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-35</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-13</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-13</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-35</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-dr-bolni-marius-nagalo</loc>
@@ -1363,10 +1270,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-16</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-34</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-12</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-12</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-34</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/les-seminar-dr-mindy-findlater</loc>
@@ -1378,10 +1285,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-15</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-11</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-36</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-36</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-11</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/navigating-usa-jobs-finding-applying-federal-jobs</loc>
@@ -1393,10 +1300,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-14</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-10</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-33</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-33</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-10</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-13</loc>
@@ -1465,10 +1372,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-11</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-30</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-7</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-7</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-30</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-dr-siying-peng</loc>
@@ -1588,10 +1495,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-5</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-25</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-1</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-1</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-25</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-dr-rebeca-arevalo</loc>
@@ -1732,10 +1639,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-23</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-23</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-51019</loc>
@@ -1753,25 +1660,25 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-5319</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-5319</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-5319</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-5319</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-5319</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-42619</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-42619</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-42619</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-42619</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-42619</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-41918</loc>
@@ -1789,19 +1696,19 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-41219</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-41218</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-41219</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-41219</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-41218</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-4519</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-4519</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-4519</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/les-seminar-dr-po-lun-ma</loc>
@@ -1825,13 +1732,13 @@
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-31519</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-31519</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-31519</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-31519</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-31519</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-dr-angelica-riestra</loc>
@@ -1861,10 +1768,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-3119-0</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-3119</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-3119</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-3119</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-3119</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-22219</loc>
@@ -1897,10 +1804,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-2819</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-2819</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-2819</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-2819</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-2819</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-dr-kristin-jenkins</loc>
@@ -1921,10 +1828,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-2119</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-2119</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-2119</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-2119</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-2119</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-dr-lalo-eduardo-gonzalez-nino</loc>
@@ -2026,10 +1933,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/ccb-seminar-christine-morrison</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-101918</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-101918</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-101918</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-101918</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-101918</loc>
@@ -2038,10 +1945,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/environmental-systems-seminar-101718</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-101218</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-101218</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-101218</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-101218</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-101218</loc>
@@ -2170,6 +2077,9 @@
     <loc>https://naturalsciences.ucmerced.edu/events/test-event</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-42718</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-42718</loc>
   </url>
   <url>
@@ -2179,19 +2089,16 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-42718</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-42718</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/radiobio-podcast-7</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/radiobio-podcast-7</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-42018</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-42018</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-42018</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-42018</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-41718</loc>
@@ -2212,16 +2119,16 @@
     <loc>https://naturalsciences.ucmerced.edu/events/radiobio-podcast-6</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-4618</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-4618</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-4618</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-4618</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-4618</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-4618</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-4318</loc>
@@ -2242,6 +2149,9 @@
     <loc>https://naturalsciences.ucmerced.edu/events/radiobio-podcast-4</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-31618</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-3218</loc>
   </url>
   <url>
@@ -2251,19 +2161,16 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-31618</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-31618</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/radiopodcast</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-3918</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-3918</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-3918</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-3918</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-3918</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/les-coffee-hour-research-chat</loc>
@@ -2299,10 +2206,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-22018</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/darwin-day-lecture</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-21618</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-21618</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/darwin-day-lecture</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/radiobio-podcast-3</loc>
@@ -2320,16 +2227,16 @@
     <loc>https://naturalsciences.ucmerced.edu/events/reptile-enclosure-opening-event</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-2818</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/mcb-seminar-series-2818</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-2218</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-2818</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-2218</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-2218</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/radiobio-podcast-1</loc>
@@ -2344,10 +2251,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-11918</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-11918</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-11918</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-11918</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-11918</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquia-293-11918</loc>
@@ -2461,10 +2368,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/physics-colloquium-293-92217</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-91517</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-91517</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-91517</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-91517</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-91517</loc>
@@ -2554,10 +2461,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/spring-semester-2017-instruction-ends</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-5517</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-5517</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-5517</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-5517</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/student-awards-reception</loc>
@@ -2602,13 +2509,13 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-math-seminar-291-41417</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-41417</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-293-41417</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-41417</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-41417</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/life-environmental-sciences-seminar-4102017</loc>
@@ -2617,16 +2524,16 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-291-4717</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-4717</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-4717</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-293-4717</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/central-valley-siam-regional-student-conference-4717</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-4717</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-293-4717</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-4717</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/uc-merced-greenhouse-grand-opening</loc>
@@ -2698,13 +2605,13 @@
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-21717</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-293-21017</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-291-21017</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-series-291-21017</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-293-21017</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/seminar-applied-mathematics-2717</loc>
@@ -2926,10 +2833,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/last-day-adddrop-courses-0</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/w-stem-panel-event-9916</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-15</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-15</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/w-stem-panel-event-9916</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/w-stem-special-seminar-9916</loc>
@@ -2980,10 +2887,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-14</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/school-natural-sciences-annual-bbq</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/quantitative-systems-biology-seminar-series-14</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/quantitative-systems-biology-seminar-series-14</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/school-natural-sciences-annual-bbq</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/quantitative-systems-biology-seminar-series-13</loc>
@@ -3151,10 +3058,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/physics-seminar-series-10</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-series-5</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-series-4</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-series-4</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-series-5</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-series-10</loc>
@@ -3292,10 +3199,10 @@
     <loc>https://naturalsciences.ucmerced.edu/events/applied-mathematics-seminar-series</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/applied-math-seminar-9</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-15</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/events/chemistry-seminar-15</loc>
+    <loc>https://naturalsciences.ucmerced.edu/events/applied-math-seminar-9</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar-0</loc>
@@ -3520,6 +3427,129 @@
     <loc>https://naturalsciences.ucmerced.edu/events/qsb-seminar</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/spring-2020-stem-leaf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/fall-2020-stem-leaf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/summer-stem-outreach-programs</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/welcome-new-sns-faculty</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/clarissa-nobile-asmeret-asefaw-berhe-honored-sns-endowed-chairs</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-2</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/meet-2019-2020-school-natural-sciences-leadership-council</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/giving-back-next-generation</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/sns-staff-spotlight-joyce-yowell-research-administrator</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-4</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/jessica-blois-named-faculty-director-uc-merceds-natural-reserves-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/introducing-school-natural-sciences-new-living-learning-communities-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/outstanding-student-awards-2</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/grad-student-words-wisdom-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/alumni-advice-class-2019-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/undergraduate-words-wisdom-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-3</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/outstanding-student-awards-1</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/school-natural-sciences-t-shirts-motivate-youngsters-afar-pursue-their-college-dreams-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/promoting-inclusion-science-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/alumni-words-wisdom-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/sns-staff-spotlight-vanessa-ortega-front-desk-specialist-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/did-you-hear-5</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/welcome-new-faculty-1</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/remembering-dr-jinah-choi-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/mark-your-calendars-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/radiobio-podcast-all-about-biology-molecules-ecosystems-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/helping-undergraduates-answer-eternal-questionnow-what-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/living-learning-school-natural-sciences-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/uc-merced-faculty-students-support-merced-city-school-district%E2%80%99s-steam-center-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/content/outstanding-student-awards-2018-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/page/images/campus_map.pdf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI1LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI2LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI3LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI4LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI5LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI6LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI7LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI8LongRangePlan</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/SI9LongRangePlan</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/personnel/servicesthatweprovide</loc>
   </url>
   <url>
@@ -3631,15 +3661,6 @@
     <loc>https://naturalsciences.ucmerced.edu/news?page=102</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/page/documents/fall_2020.pdf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/people/andy-liwang</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/people/nestor-oviedo</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events-locations/personnel</loc>
   </url>
   <url>
@@ -3658,22 +3679,22 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/hsi_sheng_goan_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/neale_david_qsb_flyer.pdf</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/qian_lulu_physics_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/peng_jeffrey_ccb_flyer.pdf</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/neale_david_qsb_flyer.pdf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/closser_kristi_ccb_flyer_0.pdf</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/irvine_william_physics_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/holmes_todd_qsb_flyer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/closser_kristi_ccb_flyer_0.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/pelanda_roberta_qsb_flyer.pdf</loc>
@@ -3688,19 +3709,19 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/pazner_will_amat_flyer.pdf</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/koskella_britt_qsb_flyer.pdf</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/clark_timothy_ccb_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/jorstad_robert_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/koskella_britt_qsb_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/kat_myhre_qsb_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/kirkpatrick_jessica_physics_flyer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/kat_myhre_qsb_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/schwarz_udo_physics_flyer.pdf</loc>
@@ -3712,13 +3733,13 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/mcb_flyer_dr._day.pdf</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/allard_jun_physics_flyer.pdf</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/sarah_hamilton_amat_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/saijo_kaoru_qsb_flyer_.pdf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/allard_jun_physics_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/hai_lung_dai_ccb_flyer.pdf</loc>
@@ -3733,10 +3754,10 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/gulacar_ozcan_ccb_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/crawford_daniel_ccb_flyer_0.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/nierenberg_anna_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/nierenberg_anna_physics_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/crawford_daniel_ccb_flyer_0.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/wasser_samuel_qsb_flyer.pdf</loc>
@@ -3757,19 +3778,19 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/beller_daniel_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/delwart_eric_qsb_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/vela_javier_chemistry_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/vela_javier_chemistry_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/delwart_eric_qsb_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/gordon_vernita_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/hayes_tyrone_qsb_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/sode_olaseni_ccb_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/sode_olaseni_ccb_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/hayes_tyrone_qsb_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/ping_yuan_ccb_flyer.pdf</loc>
@@ -3835,19 +3856,19 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/morrison_christine_seminar_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/saintillan_david_amat_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/morgan_david_ccb_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/morgan_david_ccb_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/saintillan_david_amat_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/mokerjee_shona_qsb_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/bechtel_hans_ccb_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/hoefer_mark_amat_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/hoefer_mark_amat_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/bechtel_hans_ccb_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/silver_whendee_qsb_flyer.pdf</loc>
@@ -3931,6 +3952,9 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/anne_mccoy_chemistry_flyer.pdf</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/strauss_flyer.pdf</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/christine_morrison_chemistry_flyer.pdf</loc>
   </url>
   <url>
@@ -3940,16 +3964,13 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/matthais_heinkenschloss_math_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/strauss_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/troy_voorhis_chemistry_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/eric_dunham_physic_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/paz_flyer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/troy_voorhis_chemistry_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/arvind_gopinath_physics_flyer.pdf</loc>
@@ -3961,22 +3982,25 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/andres_martinez_chemistry_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/van_laar_flyer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/andrew_petit_chemistry_flyer.pdf</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/chris_rycroft_applied_math_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/joshua_casara_physics_flyer.pdf</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/van_laar_flyer.pdf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/andrew_petit_chemistry_flyer.pdf</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/rokhsar_physics_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/stacy_copp_chemistry_flyer.pdf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/sil_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/enrico_tapavicza_chemistry_flyer.pdf</loc>
@@ -3988,16 +4012,13 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/miles_lopes_applied_mathematics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/sil_flyer.pdf</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/barbara_jacak_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/fujisaki_kb.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/eric_tillman_chemistry_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/eric_tillman_chemistry_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/fujisaki_kb.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/jennifer_lu_physics_flyer.pdf</loc>
@@ -4015,10 +4036,10 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/phillips_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/henryformanflyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/victor_munzo_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/victor_munzo_physics_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/henryformanflyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/rothenberg_flyer.pdf</loc>
@@ -4030,16 +4051,16 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/alex_noy_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/christian_heyn_physic_flyer.pdf</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/mcb-flier-8-9.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/babak_sanii_physics_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/christian_heyn_physic_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/mcguire_flyer.pdf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/babak_sanii_physics_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/radiobio_logo.png</loc>
@@ -4054,10 +4075,10 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/wang_qixuan_seminar_flier.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/eva_de_alba_chemistry_flyer_0.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/adriana_briscoe3.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/adriana_briscoe3.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/eva_de_alba_chemistry_flyer_0.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/james_palko_physics_flyer.pdf</loc>
@@ -4069,10 +4090,10 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/sohpie_dumont_physics_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/boyan_lazarov_applied_math_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/aurora_jones_chemistry_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/aurora_jones_chemistry_flyer.pdf</loc>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/boyan_lazarov_applied_math_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/kevin_uno_qsb_flyer.pdf</loc>
@@ -4153,13 +4174,13 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/daniela_calvetti-_math_seminar_flyer.pdf</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/gabriel_a._montano-chemistry_seminar.pdf</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/paul_ashwood-qsb_seminar.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/weihong_qiu_-_physics_seminar_flyer.pdf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/gabriel_a._montano-chemistry_seminar.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/vrushali_bokil-math_seminar.pdf</loc>
@@ -4207,13 +4228,13 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/suzanne_mcgaugh-qsb_flyer.pdf</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/gergely_zimanyi-physics_website.pdf</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/lee-ping_wang-chemistry_flyer.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/johanna_schmitt-qsb_flyer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/gergely_zimanyi-physics_website.pdf</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/documents/mercedes_rincon-qsb_flyer_2317.pdf</loc>
@@ -4348,6 +4369,15 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/event/documents/linqing_wen-w-stem_flyer_.pdf</loc>
   </url>
   <url>
+    <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/page/documents/fall_2020.pdf</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/people/andy-liwang</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/people/nestor-oviedo</loc>
+  </url>
+  <url>
     <loc>https://naturalsciences.ucmerced.edu/personnel/faculty-recruitment/initiating-search</loc>
   </url>
   <url>
@@ -4408,9 +4438,6 @@
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/page/documents/staff_position_recruitment_checklist.docx</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/sites/g/files/ufvvjh1296/f/page/documents/2026_ucm_student_assistant_pay_schedule.pdf</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/internal/SNSStudentRecruitmentForm</loc>
   </url>
   <url>
@@ -4456,9 +4483,6 @@
     <loc>https://naturalsciences.ucmerced.edu/news?page=94</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/faculty-awards-fellowships/fellowships</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events-locations/personnel?page=1</loc>
   </url>
   <url>
@@ -4499,6 +4523,9 @@
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/taxonomy/term/471/feed</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/faculty-awards-fellowships/fellowships</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/sites/naturalsciences.ucmerced.edu/files/people/a1-_faculty_search_plan.docx</loc>
@@ -4543,21 +4570,6 @@
     <loc>https://naturalsciences.ucmerced.edu/news?page=90</loc>
   </url>
   <url>
-    <loc>https://naturalsciences.ucmerced.edu/people/sora-kim-1</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/people/juan-c-meza-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/people/linda-s-hirst-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/people/asmeret-asefaw-berhe-0</loc>
-  </url>
-  <url>
-    <loc>https://naturalsciences.ucmerced.edu/taxonomy/term/1941/feed</loc>
-  </url>
-  <url>
     <loc>https://naturalsciences.ucmerced.edu/events-locations/general?page=9</loc>
   </url>
   <url>
@@ -4580,6 +4592,21 @@
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/events-locations/general?page=15</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/people/sora-kim-1</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/people/juan-c-meza-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/people/linda-s-hirst-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/people/asmeret-asefaw-berhe-0</loc>
+  </url>
+  <url>
+    <loc>https://naturalsciences.ucmerced.edu/taxonomy/term/1941/feed</loc>
   </url>
   <url>
     <loc>https://naturalsciences.ucmerced.edu/news?page=21</loc>

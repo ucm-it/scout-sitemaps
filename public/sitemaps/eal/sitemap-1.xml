@@ -19,9 +19,6 @@
     <loc>https://eal.ucmerced.edu/instruments/icp-ms</loc>
   </url>
   <url>
-    <loc>https://eal.ucmerced.edu/instruments/icp-oes</loc>
-  </url>
-  <url>
     <loc>https://eal.ucmerced.edu/instruments/ion-chromatography</loc>
   </url>
   <url>
@@ -53,6 +50,9 @@
   </url>
   <url>
     <loc>https://eal.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://eal.ucmerced.edu/instruments/icp-oes</loc>
   </url>
   <url>
     <loc>https://eal.ucmerced.edu/sites/g/files/ufvvjh751/f/page/documents/record_of_initial_eal_safety_training.docx</loc>

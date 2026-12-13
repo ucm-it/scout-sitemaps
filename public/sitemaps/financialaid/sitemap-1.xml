@@ -46,9 +46,6 @@
     <loc>https://financialaid.ucmerced.edu/FWS</loc>
   </url>
   <url>
-    <loc>https://financialaid.ucmerced.edu/receiving-your-aid</loc>
-  </url>
-  <url>
     <loc>https://financialaid.ucmerced.edu/AwardLetter</loc>
   </url>
   <url>
@@ -176,6 +173,9 @@
   </url>
   <url>
     <loc>https://financialaid.ucmerced.edu/rss.xml</loc>
+  </url>
+  <url>
+    <loc>https://financialaid.ucmerced.edu/receiving-your-aid</loc>
   </url>
   <url>
     <loc>https://financialaid.ucmerced.edu/federal-loans</loc>
@@ -719,6 +719,9 @@
   </url>
   <url>
     <loc>https://financialaid.ucmerced.edu/sites/financialaid.ucmerced.edu/files/documents/24-25/spcir2_2425.pdf</loc>
+  </url>
+  <url>
+    <loc>https://financialaid.ucmerced.edu/events/fafsa-cadaa-workshop-6</loc>
   </url>
   <url>
     <loc>https://financialaid.ucmerced.edu/events/fafsacadaa-tabling-event-5</loc>

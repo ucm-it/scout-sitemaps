@@ -43,9 +43,6 @@
     <loc>https://uroc.ucmerced.edu/soar</loc>
   </url>
   <url>
-    <loc>https://uroc.ucmerced.edu/surf</loc>
-  </url>
-  <url>
     <loc>https://uroc.ucmerced.edu/surf/alumni</loc>
   </url>
   <url>
@@ -143,6 +140,9 @@
   </url>
   <url>
     <loc>https://uroc.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://uroc.ucmerced.edu/surf</loc>
   </url>
   <url>
     <loc>https://uroc.ucmerced.edu/node/411</loc>

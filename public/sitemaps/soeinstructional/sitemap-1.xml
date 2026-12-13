@@ -34,9 +34,6 @@
     <loc>https://soeinstructional.ucmerced.edu/instructional-labs/biomedical-sciences-physics-bsp</loc>
   </url>
   <url>
-    <loc>https://soeinstructional.ucmerced.edu/instructional-labs/bioengineering-bioe/bsp-401-life-science-engineering-1-lab</loc>
-  </url>
-  <url>
     <loc>https://soeinstructional.ucmerced.edu/instructional-labs/bioengineering-bioe/bsp-403-life-science-engineering-2</loc>
   </url>
   <url>
@@ -137,6 +134,9 @@
   </url>
   <url>
     <loc>https://soeinstructional.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://soeinstructional.ucmerced.edu/instructional-labs/bioengineering-bioe/bsp-401-life-science-engineering-1-lab</loc>
   </url>
   <url>
     <loc>https://soeinstructional.ucmerced.edu/instructional-labs/makerspace-rps/service-requests</loc>

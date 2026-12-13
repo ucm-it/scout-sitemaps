@@ -34,9 +34,6 @@
     <loc>https://pace.ucmerced.edu/programs/pre-college</loc>
   </url>
   <url>
-    <loc>https://pace.ucmerced.edu/programs/pre-college/child-development-care</loc>
-  </url>
-  <url>
     <loc>https://pace.ucmerced.edu/programs/pre-college/future-teachers</loc>
   </url>
   <url>
@@ -128,6 +125,9 @@
   </url>
   <url>
     <loc>https://pace.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://pace.ucmerced.edu/programs/pre-college/child-development-care</loc>
   </url>
   <url>
     <loc>https://pace.ucmerced.edu/content/computer-science-authorization</loc>

@@ -31,9 +31,6 @@
     <loc>https://hr.ucmerced.edu/talent-acquisition/employment-faq-applicants</loc>
   </url>
   <url>
-    <loc>https://hr.ucmerced.edu/benefits</loc>
-  </url>
-  <url>
     <loc>https://hr.ucmerced.edu/employee-resources/employee-services</loc>
   </url>
   <url>
@@ -103,37 +100,16 @@
     <loc>https://hr.ucmerced.edu/forms/independent-contractor-forms</loc>
   </url>
   <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/open-enrollment-0</loc>
-  </url>
-  <url>
     <loc>https://hr.ucmerced.edu/hr-units/benefits/webinars</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
+    <loc>https://hr.ucmerced.edu/benefits</loc>
+  </url>
+  <url>
     <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/documents/hr_org_chart_6.26.26.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/news-and-updates</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-saving-programs</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/accommodations</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/workers-compensation</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/other-benefits</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/wellness</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/telecommute</loc>
@@ -143,6 +119,9 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/HybridWorkArrangementsFAQ</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/workers-compensation</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/winter_weather_faqs</loc>
@@ -164,6 +143,24 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/UCOP</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/news-and-updates</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-saving-programs</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/accommodations</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/other-benefits</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/wellness</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/leaves-absence/types</loc>
@@ -358,7 +355,7 @@
     <loc>https://hr.ucmerced.edu/files/page/documents/request_for_exception_to_ppsm_30.pdf</loc>
   </url>
   <url>
-    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/documents/waiver_of_recruitment_request.pdf</loc>
+    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/page/documents/waiver_of_recruitment_request_12.7.26.pdf</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/files/page/documents/near_relative_request_for_new_hire_form.pdf</loc>
@@ -415,12 +412,6 @@
     <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/documents/uc_merced_independent_contractor_reapprove_packet_rev_jan2025.pdf</loc>
   </url>
   <url>
-    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/page/documents/open_enrollment_flyer.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/other-benefits/scholarshare</loc>
-  </url>
-  <url>
     <loc>https://hr.ucmerced.edu/hr-units/benefits/webinars/january-webinars</loc>
   </url>
   <url>
@@ -455,6 +446,78 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/hr-units/benefits/webinars/december-webinar</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/files/documents/job_aid_telecommute_agreement.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/documents/completing_your_alternate_work_schedule.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/alternate_work_schedule_job_aid_rv.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/edxvbf-completing_your_alternate_work_schedule_0.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/documents/alternative_work_schedule_considerations.doc</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/workers-compensation/injury-illness-reporting-procedure</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/workers-compensation/medical-treatment-authorization-and-facilities</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/content/workers-compensation-faq</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/node/9091</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/node/9111</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/node/9101</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/Career_Advising</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hrtdprograms</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hrtdservices</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hrtdtools</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/uclc-resources</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/page/documents/course_request.xlsx</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/uclc-manager</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/uclc-troubleshoot</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/mandatory_trainings</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/uclc_FAQs</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/uclc-contact</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/Campus-Affinity-Groups</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/page/documents/cal_cas_auto_home_renter_insurance_faq__0.pdf</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/page/documents/2025_oe_flyer_0.pdf</loc>
@@ -517,24 +580,6 @@
     <loc>https://hr.ucmerced.edu/hr-units/benefits/accommodations/lactation-accommodation</loc>
   </url>
   <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/workers-compensation/injury-illness-reporting-procedure</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/workers-compensation/medical-treatment-authorization-and-facilities</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/content/workers-compensation-faq</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/node/9091</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/node/9111</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/node/9101</loc>
-  </url>
-  <url>
     <loc>https://hr.ucmerced.edu/hr-units/benefits/other-benefits/bright-horizons-care-advantage</loc>
   </url>
   <url>
@@ -542,6 +587,9 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/hr-units/benefits/other-benefits/reduced-fee-enrollment</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/other-benefits/scholarshare</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/hr-units/benefits/other-benefits/health-care-facilitator</loc>
@@ -557,57 +605,6 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/files/documents/bright_horzions_webinar_schedule_2020.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/files/documents/job_aid_telecommute_agreement.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/documents/completing_your_alternate_work_schedule.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/alternate_work_schedule_job_aid_rv.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/edxvbf-completing_your_alternate_work_schedule_0.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/documents/alternative_work_schedule_considerations.doc</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/Career_Advising</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hrtdprograms</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hrtdservices</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hrtdtools</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/uclc-resources</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/page/documents/course_request.xlsx</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/uclc-manager</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/uclc-troubleshoot</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/mandatory_trainings</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/uclc_FAQs</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/uclc-contact</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/Campus-Affinity-Groups</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/your-guide-to-uc-disability-benefits-fact-sheet_0.pdf</loc>
@@ -856,57 +853,6 @@
     <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/proof_of_service_-_appendix_2_-_fillable.pdf</loc>
   </url>
   <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/spring_into_motion_2025_uc_merced.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits/health-insurance-marketplace</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits/disability</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-saving-programs/uc-retirement-plan/ucrp-buyback</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-benefits/uc-retirement-plan/ucrp-death-benefits</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-benefits/uc-retirement-plan/ucrp-disability-benefits</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/transitional_return_to_work_procedure.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/trtw_-_supervisor_information_sheet_0.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/trtw_-_employee_information_sheet_0.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/trtw_plan_agreement_1.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/ucm_reasonable_accommodation_procedure.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/documentation_of_reasonable_accommodation.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/ucm_medical_separation_procedure.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/medical_separation_memo_review_checklist_-_appendix_1.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/proof_of_service_-_appendix_2.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/uc_merced_campuswayfindingmap_lactationmap2024_v239_002.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/lacation_room_request</loc>
-  </url>
-  <url>
     <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/dwc_-_1.pdf</loc>
   </url>
   <url>
@@ -956,12 +902,6 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/files/page/documents/form_-_work_status_report.docx</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/documents/reduce_fee_enrollment_form_rev_03.2022.pdf</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/uc_medical_plan_availability_2025.xlsx</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/Career_Development_Connection</loc>
@@ -1024,6 +964,63 @@
     <loc>https://hr.ucmerced.edu/uclc_liaison</loc>
   </url>
   <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/spring_into_motion_2025_uc_merced.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits/health-insurance-marketplace</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits/disability</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-saving-programs/uc-retirement-plan/ucrp-buyback</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-benefits/uc-retirement-plan/ucrp-death-benefits</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/retirement-benefits/uc-retirement-plan/ucrp-disability-benefits</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/transitional_return_to_work_procedure.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/trtw_-_supervisor_information_sheet_0.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/trtw_-_employee_information_sheet_0.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/trtw_plan_agreement_1.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/ucm_reasonable_accommodation_procedure.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/documentation_of_reasonable_accommodation.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/ucm_medical_separation_procedure.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/medical_separation_memo_review_checklist_-_appendix_1.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/proof_of_service_-_appendix_2.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/uc_merced_campuswayfindingmap_lactationmap2024_v239_002.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/lacation_room_request</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/documents/reduce_fee_enrollment_form_rev_03.2022.pdf</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/sites/hr.ucmerced.edu/files/page/documents/uc_medical_plan_availability_2025.xlsx</loc>
+  </url>
+  <url>
     <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/page/documents/catastrophic_leave_donation_program.pdf</loc>
   </url>
   <url>
@@ -1054,7 +1051,7 @@
     <loc>https://hr.ucmerced.edu/hr-units/compensation/compensation-guides/employee-initiated-reduction-time-erit/employee-initiated</loc>
   </url>
   <url>
-    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/documents/uc_merced_star_program_nomination_form_2026-2027.pdf</loc>
+    <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/documents/uc_merced_star_program_nomination_form_2026-2027_v2.pdf</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/talent-acquisition/employment-guides/how-plan-new-team-member</loc>
@@ -1067,9 +1064,6 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/hr-units/talent-acquisition/hiring-manager-toolkit/special-conditions-employment</loc>
-  </url>
-  <url>
-    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits/disability/coverage-type</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/Course-Requirements-for-the-UC-People-Management-Series-and-Certificate</loc>
@@ -1133,6 +1127,9 @@
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/research_security_uc</loc>
+  </url>
+  <url>
+    <loc>https://hr.ucmerced.edu/hr-units/benefits/health-welfare-benefits/disability/coverage-type</loc>
   </url>
   <url>
     <loc>https://hr.ucmerced.edu/sites/g/files/ufvvjh1046/f/documents/near_relative_request_for_new_hire_form_2026.pdf</loc>

@@ -19,9 +19,6 @@
     <loc>https://mechatronics.ucmerced.edu/members/undergraduate-students</loc>
   </url>
   <url>
-    <loc>https://mechatronics.ucmerced.edu/join</loc>
-  </url>
-  <url>
     <loc>https://mechatronics.ucmerced.edu/node/59</loc>
   </url>
   <url>
@@ -101,6 +98,9 @@
   </url>
   <url>
     <loc>https://mechatronics.ucmerced.edu/node/68</loc>
+  </url>
+  <url>
+    <loc>https://mechatronics.ucmerced.edu/join</loc>
   </url>
   <url>
     <loc>https://mechatronics.ucmerced.edu/news?page=1</loc>
@@ -1642,9 +1642,6 @@
     <loc>https://mechatronics.ucmerced.edu/ME190UAS-2017-Summer</loc>
   </url>
   <url>
-    <loc>https://mechatronics.ucmerced.edu/DroneDMV</loc>
-  </url>
-  <url>
     <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/page/documents/cfp_05s.pdf</loc>
   </url>
   <url>
@@ -1741,18 +1738,6 @@
     <loc>https://mechatronics.ucmerced.edu/dronepilots</loc>
   </url>
   <url>
-    <loc>https://mechatronics.ucmerced.edu/FAACOE</loc>
-  </url>
-  <url>
-    <loc>https://mechatronics.ucmerced.edu/scientific-data-drone-test-site</loc>
-  </url>
-  <url>
-    <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/news/documents/uav-safetyworkshop-flyer.docx</loc>
-  </url>
-  <url>
-    <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/news/documents/uav_safety_and_best_practices_program.pdf</loc>
-  </url>
-  <url>
     <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/page/documents/frontmatter-math_2nd_crc_final_0.pdf</loc>
   </url>
   <url>
@@ -1783,9 +1768,6 @@
     <loc>http://mechatronics.ucmerced.edu/ME190UAS-2017-Summer</loc>
   </url>
   <url>
-    <loc>http://mechatronics.ucmerced.edu/DroneDMV</loc>
-  </url>
-  <url>
     <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/news/documents/gcn_ucm_cba_forum_agenda_5-3-17_gd.pdf</loc>
   </url>
   <url>
@@ -1799,6 +1781,27 @@
   </url>
   <url>
     <loc>https://mechatronics.ucmerced.edu/REU-USDA</loc>
+  </url>
+  <url>
+    <loc>https://mechatronics.ucmerced.edu/DroneDMV</loc>
+  </url>
+  <url>
+    <loc>http://mechatronics.ucmerced.edu/bigideas</loc>
+  </url>
+  <url>
+    <loc>http://mechatronics.ucmerced.edu/biochar</loc>
+  </url>
+  <url>
+    <loc>https://mechatronics.ucmerced.edu/FAACOE</loc>
+  </url>
+  <url>
+    <loc>https://mechatronics.ucmerced.edu/scientific-data-drone-test-site</loc>
+  </url>
+  <url>
+    <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/news/documents/uav-safetyworkshop-flyer.docx</loc>
+  </url>
+  <url>
+    <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/news/documents/uav_safety_and_best_practices_program.pdf</loc>
   </url>
   <url>
     <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/page/documents/ca_led_faa_uas_coe_team_survey_bstark_-yqchen-jviers_govrel_edits_0.docx</loc>
@@ -1829,11 +1832,5 @@
   </url>
   <url>
     <loc>https://mechatronics.ucmerced.edu/sites/mechatronics.ucmerced.edu/files/page/documents/14_07_14_castle_layoutcoa_sites.pptx</loc>
-  </url>
-  <url>
-    <loc>http://mechatronics.ucmerced.edu/bigideas</loc>
-  </url>
-  <url>
-    <loc>http://mechatronics.ucmerced.edu/biochar</loc>
   </url>
 </urlset>

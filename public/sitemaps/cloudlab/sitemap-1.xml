@@ -43,9 +43,6 @@
     <loc>https://cloudlab.ucmerced.edu/~mehdi-bahrami</loc>
   </url>
   <url>
-    <loc>https://cloudlab.ucmerced.edu/~mehdi-bahrami/granted_us_patents</loc>
-  </url>
-  <url>
     <loc>https://cloudlab.ucmerced.edu/~mehdi-bahrami/honors</loc>
   </url>
   <url>
@@ -86,6 +83,9 @@
   </url>
   <url>
     <loc>https://cloudlab.ucmerced.edu/rss.xml</loc>
+  </url>
+  <url>
+    <loc>https://cloudlab.ucmerced.edu/~mehdi-bahrami/granted_us_patents</loc>
   </url>
   <url>
     <loc>http://cloudlab.ucmerced.edu/</loc>

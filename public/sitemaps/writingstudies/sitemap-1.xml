@@ -31,9 +31,6 @@
     <loc>https://writingstudies.ucmerced.edu/faculty</loc>
   </url>
   <url>
-    <loc>https://writingstudies.ucmerced.edu/content/estee-beck</loc>
-  </url>
-  <url>
     <loc>https://writingstudies.ucmerced.edu/content/eileen-kogl-camfield</loc>
   </url>
   <url>
@@ -71,6 +68,9 @@
   </url>
   <url>
     <loc>https://writingstudies.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://writingstudies.ucmerced.edu/content/estee-beck</loc>
   </url>
   <url>
     <loc>https://writingstudies.ucmerced.edu/2026LitFestSchedule</loc>

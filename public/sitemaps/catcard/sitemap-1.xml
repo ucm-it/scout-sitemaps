@@ -67,9 +67,6 @@
     <loc>https://catcard.ucmerced.edu/icatcard-web-services/ice</loc>
   </url>
   <url>
-    <loc>https://catcard.ucmerced.edu/services/appreciation-recognition</loc>
-  </url>
-  <url>
     <loc>https://catcard.ucmerced.edu/activate</loc>
   </url>
   <url>
@@ -104,6 +101,9 @@
   </url>
   <url>
     <loc>https://catcard.ucmerced.edu/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://catcard.ucmerced.edu/services/appreciation-recognition</loc>
   </url>
   <url>
     <loc>https://catcard.ucmerced.edu/services/patron-lookup</loc>
