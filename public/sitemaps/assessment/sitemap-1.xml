@@ -49,6 +49,9 @@
     <loc>https://assessment.ucmerced.edu/academic/undergraduate-learning-outcomes</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/undergraduate-learning-outcomes/2023-2024</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/academic/undergraduate-learning-outcomes/2022-2023</loc>
   </url>
   <url>
@@ -172,9 +175,6 @@
     <loc>https://assessment.ucmerced.edu/contact-us</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/undergraduate-learning-outcomes/2023-2024</loc>
-  </url>
-  <url>
     <loc>https://assessment.ucmerced.edu/assessment-planning-council/campus-working-group-assessment</loc>
   </url>
   <url>
@@ -202,13 +202,13 @@
     <loc>https://assessment.ucmerced.edu/events/graduate-student-support-survey-admitted-incoming-graduate-students</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/faculty-academic-appointee-experience-survey</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/faculty-academic-appointee-experience-survey-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/uc-undergraduate-cost-attendance-survey-coas-sample-undergraduate-students</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/faculty-academic-appointee-experience-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/uc-graduate-student-experience-survey-ucgses</loc>
@@ -229,13 +229,13 @@
     <loc>https://assessment.ucmerced.edu/events/housing-experience-survey-undergraduates-campus-housing-0</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel-1</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/new-student-survey-new-frosh-transfer-students</loc>
@@ -256,6 +256,12 @@
     <loc>https://assessment.ucmerced.edu/events/how-we-work-feedback-tool</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-5</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-6</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-7</loc>
   </url>
   <url>
@@ -263,12 +269,6 @@
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-4</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-5</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-6</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/uc-graduate-student-cost-attendance-survey</loc>
@@ -286,13 +286,13 @@
     <loc>https://assessment.ucmerced.edu/events/uc-merced-employee-healthcare-needs-survey-0</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/housing-experience-survey-undergraduates-campus-housing</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-faculty-and-staff-working-campus-1</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-faculty-and-staff-working-campus-2</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/housing-experience-survey-undergraduates-campus-housing</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/faculty-community-engaged-research-survey-all-faculty</loc>
@@ -310,6 +310,9 @@
     <loc>https://assessment.ucmerced.edu/events/cucsasystemwide-hr-staff-engagement-survey</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-2</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/ucmpd-survey</loc>
   </url>
   <url>
@@ -319,16 +322,7 @@
     <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-1</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/ucmpd-survey-2</loc>
-  </url>
-  <url>
     <loc>https://assessment.ucmerced.edu/events/uc-systemwide-academic-senate-survey-all-faculty-and-instructors</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/taps-office-sustainability-survey-1</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/taps-office-sustainability-survey-2</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/taps-office-sustainability-survey</loc>
@@ -337,25 +331,31 @@
     <loc>https://assessment.ucmerced.edu/events/taps-office-sustainability-survey-0</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/taps-office-sustainability-survey-1</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/taps-office-sustainability-survey-2</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/healthy-minds-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/healthy-minds-survey-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/graduating-senior-survey-ay-20-21-graduating-seniors</loc>
+    <loc>https://assessment.ucmerced.edu/events/national-collegiate-health-assessment-ncha-survey-sample-undergraduate-students</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/national-collegiate-health-assessment-ncha-survey-sample-undergraduate-students</loc>
+    <loc>https://assessment.ucmerced.edu/events/graduating-senior-survey-ay-20-21-graduating-seniors</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/national-collegiate-health-assessment-ncha-survey-sample-graduate-students</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/uc-undergraduate-cost-attendance-survey-coas-sample-undergraduates</loc>
+    <loc>https://assessment.ucmerced.edu/events/university-california-graduate-student-experience-survey</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/university-california-graduate-student-experience-survey</loc>
+    <loc>https://assessment.ucmerced.edu/events/uc-undergraduate-cost-attendance-survey-coas-sample-undergraduates</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/national-survey-student-engagement-nsse-frosh-and-seniors-0</loc>
@@ -370,10 +370,10 @@
     <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-faculty-and-staff-working-campus-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/fiscal-responsibility-survey</loc>
+    <loc>https://assessment.ucmerced.edu/events/fiscal-responsibility-survey-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/fiscal-responsibility-survey-0</loc>
+    <loc>https://assessment.ucmerced.edu/events/fiscal-responsibility-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/iaim-study-all-undergraduate-students</loc>
@@ -382,16 +382,10 @@
     <loc>https://assessment.ucmerced.edu/events/new-student-survey-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/merced-clinic-employee-health-care-needs-survey-0</loc>
-  </url>
-  <url>
     <loc>https://assessment.ucmerced.edu/events/merced-clinic-employee-health-care-needs-survey</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-1</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-2</loc>
+    <loc>https://assessment.ucmerced.edu/events/merced-clinic-employee-health-care-needs-survey-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/october-student-experience-survey-all-undergraduates</loc>
@@ -400,13 +394,19 @@
     <loc>https://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-0</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-1</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-2</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/no-food-left-behind-survey-nflb-participants</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff</loc>
+    <loc>https://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff-0</loc>
+    <loc>https://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/september-student-experience-survey-all-undergraduates</loc>
@@ -595,10 +595,10 @@
     <loc>https://assessment.ucmerced.edu/events/transportation-and-parking-services-survey-students-faculty-and-staff</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users</loc>
+    <loc>https://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users-0</loc>
+    <loc>https://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/future-cultural-spaces-survey-all-students-faculty-and-staff</loc>
@@ -625,19 +625,19 @@
     <loc>https://assessment.ucmerced.edu/events/research-data-census-survey</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/staff-assembly-and-staff-wellness-priorities-survey</loc>
-  </url>
-  <url>
     <loc>https://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-student-sfc-users</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-student-sfc-users-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/hsri-5-year-review-survey</loc>
+    <loc>https://assessment.ucmerced.edu/events/staff-assembly-and-staff-wellness-priorities-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/food-truck-and-dining-center-survey</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/hsri-5-year-review-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/faculty-senate-service-preference-survey</loc>
@@ -658,10 +658,10 @@
     <loc>https://assessment.ucmerced.edu/events/faculty-climate-survey</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc-0</loc>
+    <loc>https://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc</loc>
+    <loc>https://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/graduate-student-survey-all-current-graduate-students</loc>
@@ -676,22 +676,22 @@
     <loc>https://assessment.ucmerced.edu/events/undergraduate-alumni-survey-alumni-1-3-and-5-years-post-graduation</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/childcare-survey</loc>
-  </url>
-  <url>
     <loc>https://assessment.ucmerced.edu/events/childcare-survey-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/childcare-survey-1</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/childcare-survey</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/soe-administrative-assessment-survey-soe-faculty</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/soe-candidate-survey-soe-faculty-candidates</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/staff-engagement-survey</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/soe-administrative-assessment-survey-soe-faculty</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/graduating-senior-survey-all-graduating-seniors</loc>
@@ -703,10 +703,10 @@
     <loc>https://assessment.ucmerced.edu/events/act-survey-staff-who-use-act-some-facultystudents-may-also-be-surveyed</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey</loc>
+    <loc>https://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey-0</loc>
+    <loc>https://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/financial-wellness-survey</loc>
@@ -721,6 +721,9 @@
     <loc>https://assessment.ucmerced.edu/events/coc-faculty-senate-survey</loc>
   </url>
   <url>
+    <loc>https://assessment.ucmerced.edu/events/communications-survey-all-undergraduates</loc>
+  </url>
+  <url>
     <loc>https://assessment.ucmerced.edu/events/communications-survey-1</loc>
   </url>
   <url>
@@ -730,25 +733,22 @@
     <loc>https://assessment.ucmerced.edu/events/communications-survey-0</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/communications-survey-all-undergraduates</loc>
+    <loc>https://assessment.ucmerced.edu/events/sns-administrative-services-survey-sns-faculty</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/housing-and-residence-life-satisfaction-survey-all-students-housing</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/sns-administrative-services-survey-sns-faculty</loc>
-  </url>
-  <url>
     <loc>https://assessment.ucmerced.edu/events/faculty-senate-committee-experience-survey-currentpast-senate-faculty</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/ssha-undergraduate-research-opportunities-survey-ssha-faculty</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-survey-0</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/ssha-undergraduate-research-opportunities-survey-ssha-faculty</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/it-cloud-service-survey</loc>
@@ -799,28 +799,28 @@
     <loc>https://assessment.ucmerced.edu/events/identity-management-survey</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/dars-satisfaction-survey</loc>
-  </url>
-  <url>
-    <loc>https://assessment.ucmerced.edu/events/dars-satisfaction-survey-1</loc>
-  </url>
-  <url>
     <loc>https://assessment.ucmerced.edu/events/dars-satisfaction-survey-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/dars-satisfaction-survey-2</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/cob-leed-award-survey-2</loc>
+    <loc>https://assessment.ucmerced.edu/events/dars-satisfaction-survey</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/cob-leed-award-survey</loc>
+    <loc>https://assessment.ucmerced.edu/events/dars-satisfaction-survey-1</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/cob-leed-award-survey-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/cob-leed-award-survey-1</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/cob-leed-award-survey-2</loc>
+  </url>
+  <url>
+    <loc>https://assessment.ucmerced.edu/events/cob-leed-award-survey</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/graduate-student-support-ucop-survey-graduate-applicants</loc>
@@ -835,10 +835,10 @@
     <loc>https://assessment.ucmerced.edu/events/commute-verification-survey-sample-staff-and-faculty</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/graduating-senior-survey-all-undergraduate-seniors</loc>
+    <loc>https://assessment.ucmerced.edu/events/university-california-undergraduate-experience-survey-ucues-all-undergraduates</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/university-california-undergraduate-experience-survey-ucues-all-undergraduates</loc>
+    <loc>https://assessment.ucmerced.edu/events/graduating-senior-survey-all-undergraduate-seniors</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/cost-attendance-ucop-survey-all-undergraduates</loc>
@@ -850,10 +850,10 @@
     <loc>https://assessment.ucmerced.edu/events/housing-and-residence-life-satisfaction-survey</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students-0</loc>
+    <loc>https://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students</loc>
   </url>
   <url>
-    <loc>https://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students</loc>
+    <loc>https://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students-0</loc>
   </url>
   <url>
     <loc>https://assessment.ucmerced.edu/events/new-student-survey-all-freshmen-transfers</loc>
@@ -1237,13 +1237,13 @@
     <loc>http://assessment.ucmerced.edu/events/graduate-student-support-survey-admitted-incoming-graduate-students</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/faculty-academic-appointee-experience-survey</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/faculty-academic-appointee-experience-survey-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/uc-undergraduate-cost-attendance-survey-coas-sample-undergraduate-students</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/faculty-academic-appointee-experience-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/uc-graduate-student-experience-survey-ucgses</loc>
@@ -1264,13 +1264,13 @@
     <loc>http://assessment.ucmerced.edu/events/housing-experience-survey-undergraduates-campus-housing-0</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel-1</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-campus-stafffacultyacademic-personnel</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/new-student-survey-new-frosh-transfer-students</loc>
@@ -1291,6 +1291,12 @@
     <loc>http://assessment.ucmerced.edu/events/how-we-work-feedback-tool</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-5</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-6</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-7</loc>
   </url>
   <url>
@@ -1298,12 +1304,6 @@
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-4</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-5</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-6</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/uc-graduate-student-cost-attendance-survey</loc>
@@ -1321,13 +1321,13 @@
     <loc>http://assessment.ucmerced.edu/events/uc-merced-employee-healthcare-needs-survey-0</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/housing-experience-survey-undergraduates-campus-housing</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-faculty-and-staff-working-campus-1</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-faculty-and-staff-working-campus-2</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/housing-experience-survey-undergraduates-campus-housing</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/faculty-community-engaged-research-survey-all-faculty</loc>
@@ -1345,6 +1345,9 @@
     <loc>http://assessment.ucmerced.edu/events/cucsasystemwide-hr-staff-engagement-survey</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-2</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/ucmpd-survey</loc>
   </url>
   <url>
@@ -1354,16 +1357,7 @@
     <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-1</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/ucmpd-survey-2</loc>
-  </url>
-  <url>
     <loc>http://assessment.ucmerced.edu/events/uc-systemwide-academic-senate-survey-all-faculty-and-instructors</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/taps-office-sustainability-survey-1</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/taps-office-sustainability-survey-2</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/taps-office-sustainability-survey</loc>
@@ -1372,25 +1366,31 @@
     <loc>http://assessment.ucmerced.edu/events/taps-office-sustainability-survey-0</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/taps-office-sustainability-survey-1</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/taps-office-sustainability-survey-2</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/healthy-minds-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/healthy-minds-survey-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/graduating-senior-survey-ay-20-21-graduating-seniors</loc>
+    <loc>http://assessment.ucmerced.edu/events/national-collegiate-health-assessment-ncha-survey-sample-undergraduate-students</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/national-collegiate-health-assessment-ncha-survey-sample-undergraduate-students</loc>
+    <loc>http://assessment.ucmerced.edu/events/graduating-senior-survey-ay-20-21-graduating-seniors</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/national-collegiate-health-assessment-ncha-survey-sample-graduate-students</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/uc-undergraduate-cost-attendance-survey-coas-sample-undergraduates</loc>
+    <loc>http://assessment.ucmerced.edu/events/university-california-graduate-student-experience-survey</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/university-california-graduate-student-experience-survey</loc>
+    <loc>http://assessment.ucmerced.edu/events/uc-undergraduate-cost-attendance-survey-coas-sample-undergraduates</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/national-survey-student-engagement-nsse-frosh-and-seniors-0</loc>
@@ -1405,10 +1405,10 @@
     <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-faculty-and-staff-working-campus-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/fiscal-responsibility-survey</loc>
+    <loc>http://assessment.ucmerced.edu/events/fiscal-responsibility-survey-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/fiscal-responsibility-survey-0</loc>
+    <loc>http://assessment.ucmerced.edu/events/fiscal-responsibility-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/iaim-study-all-undergraduate-students</loc>
@@ -1417,16 +1417,10 @@
     <loc>http://assessment.ucmerced.edu/events/new-student-survey-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/merced-clinic-employee-health-care-needs-survey-0</loc>
-  </url>
-  <url>
     <loc>http://assessment.ucmerced.edu/events/merced-clinic-employee-health-care-needs-survey</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-1</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-2</loc>
+    <loc>http://assessment.ucmerced.edu/events/merced-clinic-employee-health-care-needs-survey-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/october-student-experience-survey-all-undergraduates</loc>
@@ -1435,13 +1429,19 @@
     <loc>http://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-0</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-1</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/covid-19-experience-survey-faculty-staff-grad-students-post-docs-2</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/no-food-left-behind-survey-nflb-participants</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff</loc>
+    <loc>http://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff-0</loc>
+    <loc>http://assessment.ucmerced.edu/events/ssha-leadership-survey-ssha-faculty-staff</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/september-student-experience-survey-all-undergraduates</loc>
@@ -1630,10 +1630,10 @@
     <loc>http://assessment.ucmerced.edu/events/transportation-and-parking-services-survey-students-faculty-and-staff</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users</loc>
+    <loc>http://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users-0</loc>
+    <loc>http://assessment.ucmerced.edu/events/act-satisfaction-survey-act-users</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/future-cultural-spaces-survey-all-students-faculty-and-staff</loc>
@@ -1660,19 +1660,19 @@
     <loc>http://assessment.ucmerced.edu/events/research-data-census-survey</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/staff-assembly-and-staff-wellness-priorities-survey</loc>
-  </url>
-  <url>
     <loc>http://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-student-sfc-users</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-student-sfc-users-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/hsri-5-year-review-survey</loc>
+    <loc>http://assessment.ucmerced.edu/events/staff-assembly-and-staff-wellness-priorities-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/food-truck-and-dining-center-survey</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/hsri-5-year-review-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/faculty-senate-service-preference-survey</loc>
@@ -1693,10 +1693,10 @@
     <loc>http://assessment.ucmerced.edu/events/faculty-climate-survey</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc-0</loc>
+    <loc>http://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc</loc>
+    <loc>http://assessment.ucmerced.edu/events/students-first-center-satisfaction-survey-all-students-who-use-sfc-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/graduate-student-survey-all-current-graduate-students</loc>
@@ -1711,22 +1711,22 @@
     <loc>http://assessment.ucmerced.edu/events/undergraduate-alumni-survey-alumni-1-3-and-5-years-post-graduation</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/childcare-survey</loc>
-  </url>
-  <url>
     <loc>http://assessment.ucmerced.edu/events/childcare-survey-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/childcare-survey-1</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/childcare-survey</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/soe-administrative-assessment-survey-soe-faculty</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/soe-candidate-survey-soe-faculty-candidates</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/staff-engagement-survey</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/soe-administrative-assessment-survey-soe-faculty</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/graduating-senior-survey-all-graduating-seniors</loc>
@@ -1738,10 +1738,10 @@
     <loc>http://assessment.ucmerced.edu/events/act-survey-staff-who-use-act-some-facultystudents-may-also-be-surveyed</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey</loc>
+    <loc>http://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey-0</loc>
+    <loc>http://assessment.ucmerced.edu/events/national-college-health-assessment-sample-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/financial-wellness-survey</loc>
@@ -1756,6 +1756,9 @@
     <loc>http://assessment.ucmerced.edu/events/coc-faculty-senate-survey</loc>
   </url>
   <url>
+    <loc>http://assessment.ucmerced.edu/events/communications-survey-all-undergraduates</loc>
+  </url>
+  <url>
     <loc>http://assessment.ucmerced.edu/events/communications-survey-1</loc>
   </url>
   <url>
@@ -1765,25 +1768,22 @@
     <loc>http://assessment.ucmerced.edu/events/communications-survey-0</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/communications-survey-all-undergraduates</loc>
+    <loc>http://assessment.ucmerced.edu/events/sns-administrative-services-survey-sns-faculty</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/housing-and-residence-life-satisfaction-survey-all-students-housing</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/sns-administrative-services-survey-sns-faculty</loc>
-  </url>
-  <url>
     <loc>http://assessment.ucmerced.edu/events/faculty-senate-committee-experience-survey-currentpast-senate-faculty</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/ssha-undergraduate-research-opportunities-survey-ssha-faculty</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/taps-commute-verification-survey-sample-survey-0</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/ssha-undergraduate-research-opportunities-survey-ssha-faculty</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/it-cloud-service-survey</loc>
@@ -1834,28 +1834,28 @@
     <loc>http://assessment.ucmerced.edu/events/identity-management-survey</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/dars-satisfaction-survey</loc>
-  </url>
-  <url>
-    <loc>http://assessment.ucmerced.edu/events/dars-satisfaction-survey-1</loc>
-  </url>
-  <url>
     <loc>http://assessment.ucmerced.edu/events/dars-satisfaction-survey-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/dars-satisfaction-survey-2</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/cob-leed-award-survey-2</loc>
+    <loc>http://assessment.ucmerced.edu/events/dars-satisfaction-survey</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/cob-leed-award-survey</loc>
+    <loc>http://assessment.ucmerced.edu/events/dars-satisfaction-survey-1</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/cob-leed-award-survey-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/cob-leed-award-survey-1</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/cob-leed-award-survey-2</loc>
+  </url>
+  <url>
+    <loc>http://assessment.ucmerced.edu/events/cob-leed-award-survey</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/graduate-student-support-ucop-survey-graduate-applicants</loc>
@@ -1870,10 +1870,10 @@
     <loc>http://assessment.ucmerced.edu/events/commute-verification-survey-sample-staff-and-faculty</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/graduating-senior-survey-all-undergraduate-seniors</loc>
+    <loc>http://assessment.ucmerced.edu/events/university-california-undergraduate-experience-survey-ucues-all-undergraduates</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/university-california-undergraduate-experience-survey-ucues-all-undergraduates</loc>
+    <loc>http://assessment.ucmerced.edu/events/graduating-senior-survey-all-undergraduate-seniors</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/cost-attendance-ucop-survey-all-undergraduates</loc>
@@ -1885,10 +1885,10 @@
     <loc>http://assessment.ucmerced.edu/events/housing-and-residence-life-satisfaction-survey</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students-0</loc>
+    <loc>http://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students</loc>
   </url>
   <url>
-    <loc>http://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students</loc>
+    <loc>http://assessment.ucmerced.edu/events/students-first-center-sfc-satisfaction-survey-undergraduate-and-graduate-students-0</loc>
   </url>
   <url>
     <loc>http://assessment.ucmerced.edu/events/new-student-survey-all-freshmen-transfers</loc>

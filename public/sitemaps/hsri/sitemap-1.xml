@@ -19,6 +19,9 @@
     <loc>https://hsri.ucmerced.edu/hsri-executive-committee</loc>
   </url>
   <url>
+    <loc>https://hsri.ucmerced.edu/hsri-leadership-and-staff</loc>
+  </url>
+  <url>
     <loc>https://hsri.ucmerced.edu/research</loc>
   </url>
   <url>
@@ -106,10 +109,10 @@
     <loc>https://hsri.ucmerced.edu/contact-us</loc>
   </url>
   <url>
-    <loc>https://hsri.ucmerced.edu/rss.xml</loc>
+    <loc>https://hsri.ucmerced.edu/form/hsri-affiliate-membership-application</loc>
   </url>
   <url>
-    <loc>https://hsri.ucmerced.edu/hsri-leadership-and-staff</loc>
+    <loc>https://hsri.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
     <loc>https://hsri.ucmerced.edu/content/adeyemi-yemi-adebiyi-phd</loc>
@@ -670,6 +673,24 @@
     <loc>https://hsri.ucmerced.edu/content/trevor-hirst-llb</loc>
   </url>
   <url>
+    <loc>https://hsri.ucmerced.edu/content/monica-alvarado</loc>
+  </url>
+  <url>
+    <loc>https://hsri.ucmerced.edu/content/leann-nascimento</loc>
+  </url>
+  <url>
+    <loc>https://hsri.ucmerced.edu/content/martin-reyes</loc>
+  </url>
+  <url>
+    <loc>https://hsri.ucmerced.edu/content/violet-rios</loc>
+  </url>
+  <url>
+    <loc>https://hsri.ucmerced.edu/content/jennifer-shanahan</loc>
+  </url>
+  <url>
+    <loc>https://hsri.ucmerced.edu/content/silas-verrinder</loc>
+  </url>
+  <url>
     <loc>https://hsri.ucmerced.edu/crc-booking</loc>
   </url>
   <url>
@@ -874,22 +895,7 @@
     <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/page/documents/2013health-comms-day-flyer_2.pdf</loc>
   </url>
   <url>
-    <loc>https://hsri.ucmerced.edu/content/monica-alvarado</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/content/leann-nascimento</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/content/martin-reyes</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/content/violet-rios</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/content/jennifer-shanahan</loc>
-  </url>
-  <url>
-    <loc>https://hsri.ucmerced.edu/content/silas-verrinder</loc>
+    <loc>http://hsri.ucmerced.edu</loc>
   </url>
   <url>
     <loc>https://hsri.ucmerced.edu/news?page=9</loc>
@@ -1036,9 +1042,6 @@
     <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/event/documents/research_on_a_napkin_event_.pdf</loc>
   </url>
   <url>
-    <loc>http://hsri.ucmerced.edu</loc>
-  </url>
-  <url>
     <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/event/documents/2014_valleyfeverseries_dfilipemail-2.pdf</loc>
   </url>
   <url>
@@ -1099,6 +1102,9 @@
     <loc>https://hsri.ucmerced.edu/sites/hsri.ucmerced.edu/files/event/documents/flyer_mperez.pdf</loc>
   </url>
   <url>
+    <loc>http://hsri.ucmerced.edu/rss.xml</loc>
+  </url>
+  <url>
     <loc>https://hsri.ucmerced.edu/news?page=13</loc>
   </url>
   <url>
@@ -1121,9 +1127,6 @@
   </url>
   <url>
     <loc>https://hsri.ucmerced.edu/news?page=24</loc>
-  </url>
-  <url>
-    <loc>http://hsri.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
     <loc>http://hsri.ucmerced.edu/news?page=1</loc>

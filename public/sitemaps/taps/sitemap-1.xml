@@ -37,6 +37,9 @@
     <loc>https://taps.ucmerced.edu/transportation/policies</loc>
   </url>
   <url>
+    <loc>https://taps.ucmerced.edu/transportation/zipcar</loc>
+  </url>
+  <url>
     <loc>https://taps.ucmerced.edu/transportation/airport</loc>
   </url>
   <url>
@@ -175,10 +178,10 @@
     <loc>https://taps.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
-    <loc>https://taps.ucmerced.edu/contact-us</loc>
+    <loc>https://taps.ucmerced.edu/events/fall-finals-and-winter-break-2026-2027-schedule</loc>
   </url>
   <url>
-    <loc>https://taps.ucmerced.edu/transportation/zipcar</loc>
+    <loc>https://taps.ucmerced.edu/contact-us</loc>
   </url>
   <url>
     <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/meeting_minutes_feb.pdf</loc>
@@ -215,57 +218,6 @@
   </url>
   <url>
     <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/meeting_minutes_january_2019.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4711</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4816</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4821</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4826</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4851</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4831</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4836</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4841</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/node/4846</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/route_uc_fall_2025_8_18_25.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/m-1_fall_2025_8_18_2025.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/m-2_fall_2025_8_18_2025.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/m-3_fall_2025_8_18_2025.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/m-4_fall_2025_8_18_2025pdf.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/m-5_fall_2025_8_18_2025.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/m-6_fall_2025_8_18_2025.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/Fall/2025/m-7_fall_2025_8_18_2025.pdf</loc>
   </url>
   <url>
     <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/documents/gold_runner_student_discount_flyer.jpg</loc>
@@ -368,32 +320,5 @@
   </url>
   <url>
     <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/cart_pickup_map_june_2026.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/bobcatexpress.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/c-1.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/c-2.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/e-1.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/e-2.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/fastcat.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/fastcat2.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/gline.pdf</loc>
-  </url>
-  <url>
-    <loc>https://taps.ucmerced.edu/sites/g/files/ufvvjh1811/f/page/documents/yosemiteexpress.pdf</loc>
   </url>
 </urlset>

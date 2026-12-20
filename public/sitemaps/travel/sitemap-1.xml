@@ -34,10 +34,7 @@
     <loc>https://travel.ucmerced.edu/travel-policy/group-travel</loc>
   </url>
   <url>
-    <loc>https://travel.ucmerced.edu/travel-entertainment/mileage-rates</loc>
-  </url>
-  <url>
-    <loc>https://travel.ucmerced.edu/travel-entertainment/instant-card-program</loc>
+    <loc>https://travel.ucmerced.edu/travel-policy/mileage</loc>
   </url>
   <url>
     <loc>https://travel.ucmerced.edu/entertainment-policy</loc>
@@ -52,7 +49,10 @@
     <loc>https://travel.ucmerced.edu/travel-entertainment/entertainment/standard-and-special-entertainment</loc>
   </url>
   <url>
-    <loc>https://travel.ucmerced.edu/concur-expense-request</loc>
+    <loc>https://travel.ucmerced.edu/concur</loc>
+  </url>
+  <url>
+    <loc>https://travel.ucmerced.edu/concur-reimbursement/concur-mobile-application</loc>
   </url>
   <url>
     <loc>https://travel.ucmerced.edu/concur-reimbursement/guestsnon-employees</loc>
@@ -112,9 +112,6 @@
     <loc>https://travel.ucmerced.edu/contact-us</loc>
   </url>
   <url>
-    <loc>https://travel.ucmerced.edu/concur-reimbursement/concur-mobile-application</loc>
-  </url>
-  <url>
     <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/policy_overview_document_.pdf</loc>
   </url>
   <url>
@@ -157,10 +154,7 @@
     <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/exception_for_travel_and_entertainment_policy_4.20.2023.pdf</loc>
   </url>
   <url>
-    <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/uc_merced_document_requirements.pdf</loc>
-  </url>
-  <url>
-    <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/ic_faq.docx</loc>
+    <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/travel_processing_guidance.pdf</loc>
   </url>
   <url>
     <loc>https://travel.ucmerced.edu/travel-entertainment/entertainment</loc>
@@ -175,7 +169,13 @@
     <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/group_lodging_request.pdf</loc>
   </url>
   <url>
+    <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/uc_merced_document_requirements.pdf</loc>
+  </url>
+  <url>
     <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/servicenow_definitions_.pdf</loc>
+  </url>
+  <url>
+    <loc>https://travel.ucmerced.edu/node/16</loc>
   </url>
   <url>
     <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/uc_merced_te_corporate_card_request_form_1_1.pdf</loc>
@@ -196,9 +196,6 @@
     <loc>https://travel.ucmerced.edu/node/15</loc>
   </url>
   <url>
-    <loc>https://travel.ucmerced.edu/node/16</loc>
-  </url>
-  <url>
     <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/travel_processing_guidance.docx</loc>
   </url>
   <url>
@@ -208,7 +205,7 @@
     <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/occupancy_tax_-_tot_exemption_form.pdf</loc>
   </url>
   <url>
-    <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/december_2026_travel_office_hours_agenda_updated.pdf</loc>
+    <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/december_2026_travel_office_hours_agenda_updated_1_1.pdf</loc>
   </url>
   <url>
     <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/travel_office_hours_recap_october_20_2026.pdf</loc>
@@ -218,6 +215,9 @@
   </url>
   <url>
     <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/student_travel_quick_guide_-_website_version_2.pdf</loc>
+  </url>
+  <url>
+    <loc>https://travel.ucmerced.edu/sites/travel.ucmerced.edu/files/documents/ic_faq.docx</loc>
   </url>
   <url>
     <loc>https://travel.ucmerced.edu/sites/g/files/ufvvjh1851/f/documents/student_traveler_instructions_enterprise_rental_car_po_instructions_1_003.pdf</loc>

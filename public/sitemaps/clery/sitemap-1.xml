@@ -28,9 +28,6 @@
     <loc>https://clery.ucmerced.edu/reporting</loc>
   </url>
   <url>
-    <loc>https://clery.ucmerced.edu/form/csa-report-form</loc>
-  </url>
-  <url>
     <loc>https://clery.ucmerced.edu/reporting/crime-definitions</loc>
   </url>
   <url>
@@ -65,6 +62,9 @@
   </url>
   <url>
     <loc>https://clery.ucmerced.edu/sites/clery.ucmerced.edu/files/images/jeanne_clery_clery_center.jpg</loc>
+  </url>
+  <url>
+    <loc>https://clery.ucmerced.edu/form/csa-report-form</loc>
   </url>
   <url>
     <loc>https://clery.ucmerced.edu/sites/g/files/ufvvjh631/f/documents/ucm_2026_asr.pdf</loc>

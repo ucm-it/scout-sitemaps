@@ -130,6 +130,9 @@
     <loc>https://health.ucmerced.edu/springwaiver</loc>
   </url>
   <url>
+    <loc>https://health.ucmerced.edu/insurance/faqs</loc>
+  </url>
+  <url>
     <loc>https://health.ucmerced.edu/insurance/uc-ship-mobile-apps-and-insurance-card</loc>
   </url>
   <url>
@@ -161,9 +164,6 @@
   </url>
   <url>
     <loc>https://health.ucmerced.edu/resources/new-students</loc>
-  </url>
-  <url>
-    <loc>https://health.ucmerced.edu/insurance/faqs</loc>
   </url>
   <url>
     <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/healthbrochure.pdf</loc>
@@ -247,6 +247,18 @@
     <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/medil15-32_-_medi-cal_college_students.pdf</loc>
   </url>
   <url>
+    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/fact_sheet_-_uc_ship_premium_increase_final_4-5-24_ee_fix.pdf</loc>
+  </url>
+  <url>
+    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/waiver_cancellation_form_25-26.pdf</loc>
+  </url>
+  <url>
+    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/ucship_eap_mandate.pdf</loc>
+  </url>
+  <url>
+    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/medi-cal_insurance_cards_for_merced_county.pdf</loc>
+  </url>
+  <url>
     <loc>https://health.ucmerced.edu/sites/g/files/ufvvjh1001/f/documents/26-27_ucmerced_undergrad_vol_pc-1.pdf</loc>
   </url>
   <url>
@@ -299,17 +311,5 @@
   </url>
   <url>
     <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/privacynotice_1.pdf</loc>
-  </url>
-  <url>
-    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/fact_sheet_-_uc_ship_premium_increase_final_4-5-24_ee_fix.pdf</loc>
-  </url>
-  <url>
-    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/waiver_cancellation_form_25-26.pdf</loc>
-  </url>
-  <url>
-    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/ucship_eap_mandate.pdf</loc>
-  </url>
-  <url>
-    <loc>https://health.ucmerced.edu/sites/health.ucmerced.edu/files/page/documents/medi-cal_insurance_cards_for_merced_county.pdf</loc>
   </url>
 </urlset>

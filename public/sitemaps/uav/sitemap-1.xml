@@ -19,6 +19,9 @@
     <loc>https://uav.ucmerced.edu/events</loc>
   </url>
   <url>
+    <loc>https://uav.ucmerced.edu/spring2020</loc>
+  </url>
+  <url>
     <loc>https://uav.ucmerced.edu/fall2019</loc>
   </url>
   <url>
@@ -91,9 +94,6 @@
     <loc>https://uav.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
-    <loc>https://uav.ucmerced.edu/spring2020</loc>
-  </url>
-  <url>
     <loc>https://uav.ucmerced.edu/news?page=1</loc>
   </url>
   <url>
@@ -161,9 +161,6 @@
   </url>
   <url>
     <loc>https://uav.ucmerced.edu/Preview_Day_2015</loc>
-  </url>
-  <url>
-    <loc>https://uav.ucmerced.edu/Training_Day01</loc>
   </url>
   <url>
     <loc>https://uav.ucmerced.edu/2015_Imaging_Team_Update_0</loc>

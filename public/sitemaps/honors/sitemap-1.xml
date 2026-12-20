@@ -70,6 +70,9 @@
     <loc>https://honors.ucmerced.edu/students/honors-program-requirements/uhp-academic-warning</loc>
   </url>
   <url>
+    <loc>https://honors.ucmerced.edu/students/honors-program-requirements/resources</loc>
+  </url>
+  <url>
     <loc>https://honors.ucmerced.edu/students/honors-space</loc>
   </url>
   <url>
@@ -88,7 +91,7 @@
     <loc>https://honors.ucmerced.edu/faculty-and-staff-affiliates/get-involved</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/faculty-and-affiliates/get-involved/develop-honors-course</loc>
+    <loc>https://honors.ucmerced.edu/faculty-and-staff-affiliates/get-involved/develop-honors-course</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/faculty-and-affiliates/get-involved/honors-course-by-contracts</loc>
@@ -113,9 +116,6 @@
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/rss.xml</loc>
-  </url>
-  <url>
-    <loc>https://honors.ucmerced.edu/students/honors-program-requirements/resources</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/students/honors-program-requirements/curricular-requirements</loc>
@@ -562,10 +562,10 @@
     <loc>https://honors.ucmerced.edu/events/memorial-day-holiday</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/summer-session-first-six-week</loc>
+    <loc>https://honors.ucmerced.edu/events/summer-session-d-twelve-week</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/summer-session-d-twelve-week</loc>
+    <loc>https://honors.ucmerced.edu/events/summer-session-first-six-week</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/events/final-grades-due-0</loc>
@@ -670,10 +670,10 @@
     <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-opportunities-and-overview-community-engagement-0</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-opportunities-and-overview-community-engagement-center</loc>
+    <loc>https://honors.ucmerced.edu/events/last-day-adddrop-courses</loc>
   </url>
   <url>
-    <loc>https://honors.ucmerced.edu/events/last-day-adddrop-courses</loc>
+    <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-opportunities-and-overview-community-engagement-center</loc>
   </url>
   <url>
     <loc>https://honors.ucmerced.edu/events/fall-2026-mandatory-uhp-cohort-meeting-orientation-inclusion-presented-division-equity</loc>
@@ -1024,7 +1024,7 @@
     <loc>http://honors.ucmerced.edu/faculty-and-staff-affiliates/get-involved</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/faculty-and-affiliates/get-involved/develop-honors-course</loc>
+    <loc>http://honors.ucmerced.edu/faculty-and-staff-affiliates/get-involved/develop-honors-course</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/faculty-and-affiliates/get-involved/honors-course-by-contracts</loc>
@@ -1288,10 +1288,10 @@
     <loc>http://honors.ucmerced.edu/content/kevin-mitchell</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/courtenay-monroe</loc>
+    <loc>http://honors.ucmerced.edu/content/nathan-monroe</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/nathan-monroe</loc>
+    <loc>http://honors.ucmerced.edu/content/courtenay-monroe</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/emily-moran</loc>
@@ -1399,10 +1399,10 @@
     <loc>http://honors.ucmerced.edu/content/frederick-wolf</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/yiran-xu</loc>
+    <loc>http://honors.ucmerced.edu/content/jing-xu</loc>
   </url>
   <url>
-    <loc>http://honors.ucmerced.edu/content/jing-xu</loc>
+    <loc>http://honors.ucmerced.edu/content/yiran-xu</loc>
   </url>
   <url>
     <loc>http://honors.ucmerced.edu/content/jeffrey-yoshimi</loc>

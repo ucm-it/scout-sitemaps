@@ -13,6 +13,9 @@
     <loc>https://methane.ucmerced.edu/mission</loc>
   </url>
   <url>
+    <loc>https://methane.ucmerced.edu/team</loc>
+  </url>
+  <url>
     <loc>https://methane.ucmerced.edu/contact-us</loc>
   </url>
   <url>
@@ -37,15 +40,6 @@
     <loc>https://methane.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
-    <loc>https://methane.ucmerced.edu/team</loc>
-  </url>
-  <url>
-    <loc>https://methane.ucmerced.edu/biogas</loc>
-  </url>
-  <url>
-    <loc>https://methane.ucmerced.edu/Biochar</loc>
-  </url>
-  <url>
     <loc>https://methane.ucmerced.edu/content/derek-hollenbeck</loc>
   </url>
   <url>
@@ -56,5 +50,11 @@
   </url>
   <url>
     <loc>https://methane.ucmerced.edu/content/jiahe-lu</loc>
+  </url>
+  <url>
+    <loc>https://methane.ucmerced.edu/biogas</loc>
+  </url>
+  <url>
+    <loc>https://methane.ucmerced.edu/Biochar</loc>
   </url>
 </urlset>

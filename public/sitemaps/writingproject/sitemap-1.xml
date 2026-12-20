@@ -22,6 +22,9 @@
     <loc>https://writingproject.ucmerced.edu/professional-development</loc>
   </url>
   <url>
+    <loc>https://writingproject.ucmerced.edu/professional-development/professional-development-elementary-middle-and-high-school-educators</loc>
+  </url>
+  <url>
     <loc>https://writingproject.ucmerced.edu/news</loc>
   </url>
   <url>
@@ -37,7 +40,10 @@
     <loc>https://writingproject.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
-    <loc>https://writingproject.ucmerced.edu/professional-development/professional-development-elementary-middle-and-high-school-educators</loc>
+    <loc>https://writingproject.ucmerced.edu/sites/writingproject.ucmerced.edu/files/documents/common_core_workshop_writing_opportunities.pdf</loc>
+  </url>
+  <url>
+    <loc>https://writingproject.ucmerced.edu/sites/writingproject.ucmerced.edu/files/page/documents/common_core_workshop_writing_opportunities.pdf</loc>
   </url>
   <url>
     <loc>https://writingproject.ucmerced.edu/sites/writingproject.ucmerced.edu/files/page/documents/deccommunityliteracyevent.pdf</loc>
@@ -56,11 +62,5 @@
   </url>
   <url>
     <loc>https://writingproject.ucmerced.edu/sites/writingproject.ucmerced.edu/files/page/documents/communityliteracyseriesstudentexpressionhiphopculturechattranscript.pdf</loc>
-  </url>
-  <url>
-    <loc>https://writingproject.ucmerced.edu/sites/writingproject.ucmerced.edu/files/documents/common_core_workshop_writing_opportunities.pdf</loc>
-  </url>
-  <url>
-    <loc>https://writingproject.ucmerced.edu/sites/writingproject.ucmerced.edu/files/page/documents/common_core_workshop_writing_opportunities.pdf</loc>
   </url>
 </urlset>

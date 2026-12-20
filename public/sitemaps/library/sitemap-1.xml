@@ -19,6 +19,9 @@
     <loc>https://library.ucmerced.edu/use/borrowing/ill</loc>
   </url>
   <url>
+    <loc>https://library.ucmerced.edu/use/borrowing/accessibility</loc>
+  </url>
+  <url>
     <loc>https://library.ucmerced.edu/use/spaces/study-collaborative-spaces</loc>
   </url>
   <url>
@@ -157,9 +160,6 @@
     <loc>https://library.ucmerced.edu/about/library/about-library/creative-commons</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/use/borrowing/accessibility</loc>
-  </url>
-  <url>
     <loc>https://library.ucmerced.edu/sites/g/files/ufvvjh1176/f/page/documents/20240612_establishing_sn-cv_archives_1-pager_accessible.pdf</loc>
   </url>
   <url>
@@ -208,6 +208,9 @@
     <loc>https://library.ucmerced.edu/about/library/textbook-policy</loc>
   </url>
   <url>
+    <loc>https://library.ucmerced.edu/files/page/documents/091112ucmercedcampusmap.pdf</loc>
+  </url>
+  <url>
     <loc>https://library.ucmerced.edu/sites/library.ucmerced.edu/files/page/images/kl155_indoor_tabling_b_0.jpg</loc>
   </url>
   <url>
@@ -250,13 +253,13 @@
     <loc>https://library.ucmerced.edu/contact-archives</loc>
   </url>
   <url>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/75801</loc>
+  </url>
+  <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/content/67821</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/68911</loc>
-  </url>
-  <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/10330</loc>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/72531</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/cat/library-basics</loc>
@@ -268,10 +271,13 @@
     <loc>https://library.ucmerced.edu/research/students/tutorials/content/75881</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/73731</loc>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/75871</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/cat/research-skills-intro</loc>
+  </url>
+  <url>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/76131</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/content/56321</loc>
@@ -280,19 +286,16 @@
     <loc>https://library.ucmerced.edu/research/students/tutorials/content/69611</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/76131</loc>
-  </url>
-  <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/cat/research-skills-advanced</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/content/57561</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/67791</loc>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/69761</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/75091</loc>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/67791</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/cat/resources-tools</loc>
@@ -448,9 +451,6 @@
     <loc>https://library.ucmerced.edu/about/connect/news/category/Zero-Cost%20Course%20Resources</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/files/page/documents/091112ucmercedcampusmap.pdf</loc>
-  </url>
-  <url>
     <loc>https://library.ucmerced.edu/sites/library.ucmerced.edu/files/page/documents/ucm_dcasc_collectionspolicy_20240701_et.pdf</loc>
   </url>
   <url>
@@ -461,6 +461,9 @@
   </url>
   <url>
     <loc>https://library.ucmerced.edu/about/library/lauc/lauc-m-membership</loc>
+  </url>
+  <url>
+    <loc>https://library.ucmerced.edu/sites/g/files/ufvvjh1176/f/page/documents/annual_report_ay25-26_library-11x17-rev_0.pdf</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/sites/g/files/ufvvjh1176/f/page/documents/library_annual_report_ay_2024-2025-accessible.pdf</loc>
@@ -832,9 +835,6 @@
     <loc>https://library.ucmerced.edu/vef/load/2f63a8a0674305d2040cb52782181c77?width=640&amp;amp;height=365</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/72531</loc>
-  </url>
-  <url>
     <loc>https://library.ucmerced.edu/vef/load/67852eefee17fb94f631c57de3a068c6?width=640&amp;amp;height=365</loc>
   </url>
   <url>
@@ -844,16 +844,19 @@
     <loc>https://library.ucmerced.edu/vef/load/9aa8ab74e49283b4e2e66908acbdc44e?width=640&amp;amp;height=365</loc>
   </url>
   <url>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/10330</loc>
+  </url>
+  <url>
     <loc>https://library.ucmerced.edu/vef/load/dd79adad1575c5d7d78ea71a015caba8?width=640&amp;amp;height=365</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/vef/load/887f230561dc28328f7d55d367c75e8c?width=640&amp;amp;height=365</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/vef/load/d20fbc62ff1ca6bb9a83378400abdce6?width=640&amp;amp;height=365</loc>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/68911</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/75801</loc>
+    <loc>https://library.ucmerced.edu/vef/load/d20fbc62ff1ca6bb9a83378400abdce6?width=640&amp;amp;height=365</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/vef/load/fab566431fb15d9522368bec42e2dddd?width=640&amp;amp;height=365</loc>
@@ -862,10 +865,10 @@
     <loc>https://library.ucmerced.edu/vef/load/e88667e3d6a29ffd9c710bc9d10f9cda?width=640&amp;amp;height=365</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/75871</loc>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/76201</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/76201</loc>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/73731</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/vef/load/f484be09267a3b1b28de0f99b21d3d04?width=640&amp;amp;height=365</loc>
@@ -877,13 +880,13 @@
     <loc>https://library.ucmerced.edu/research/students/tutorials/content/75811</loc>
   </url>
   <url>
-    <loc>https://library.ucmerced.edu/research/students/tutorials/content/69761</loc>
-  </url>
-  <url>
     <loc>https://library.ucmerced.edu/research/students/tutorials/content/75791</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/vef/load/ebba5f63a36ef540cd104af5f2acc1f6?width=640&amp;amp;height=365</loc>
+  </url>
+  <url>
+    <loc>https://library.ucmerced.edu/research/students/tutorials/content/75091</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/sparc/geosummit-past-agendas</loc>
@@ -893,6 +896,9 @@
   </url>
   <url>
     <loc>https://library.ucmerced.edu/node/69781</loc>
+  </url>
+  <url>
+    <loc>http://library.ucmerced.edu/form/assignment-design-consultation</loc>
   </url>
   <url>
     <loc>https://library.ucmerced.edu/acsf-openid-factory/login?destination=node/69401</loc>

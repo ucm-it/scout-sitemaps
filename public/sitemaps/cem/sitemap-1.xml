@@ -10,6 +10,9 @@
     <loc>https://cem.ucmerced.edu/building-dashboards</loc>
   </url>
   <url>
+    <loc>http://cem.ucmerced.edu/building-dashboards/cathedral</loc>
+  </url>
+  <url>
     <loc>https://cem.ucmerced.edu/building-dashboards/central-plant</loc>
   </url>
   <url>
@@ -31,13 +34,22 @@
     <loc>http://cem.ucmerced.edu/building-dashboards/student-athletics-activities-center</loc>
   </url>
   <url>
+    <loc>https://cem.ucmerced.edu/building-dashboards/gallo-recreation-center</loc>
+  </url>
+  <url>
+    <loc>https://cem.ucmerced.edu/building-dashboards/yablokoff-wallace-dining-center</loc>
+  </url>
+  <url>
     <loc>http://cem.ucmerced.edu/building-dashboards/facilities-services</loc>
   </url>
   <url>
     <loc>http://cem.ucmerced.edu/building-dashboards/sierra-terraces</loc>
   </url>
   <url>
-    <loc>https://cem.ucmerced.edu/room-management/office-scheduler</loc>
+    <loc>http://cem.ucmerced.edu/roomdashboard</loc>
+  </url>
+  <url>
+    <loc>https://cem.ucmerced.edu/roomdashboard</loc>
   </url>
   <url>
     <loc>https://cem.ucmerced.edu/requestroom</loc>
@@ -46,22 +58,22 @@
     <loc>https://cem.ucmerced.edu/projects</loc>
   </url>
   <url>
-    <loc>https://cem.ucmerced.edu/node/13</loc>
-  </url>
-  <url>
     <loc>https://cem.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
     <loc>https://cem.ucmerced.edu/contact-us</loc>
   </url>
   <url>
-    <loc>https://cem.ucmerced.edu/building-dashboards/yablokoff-wallace-dining-center</loc>
+    <loc>https://cem.ucmerced.edu/building-dashboards/cathedral</loc>
   </url>
   <url>
     <loc>https://cem.ucmerced.edu/building-dashboards/sierra-terraces</loc>
   </url>
   <url>
     <loc>https://cem.ucmerced.edu/building-dashboards/facilities-services</loc>
+  </url>
+  <url>
+    <loc>https://cem.ucmerced.edu/building-dashboards/student-athletics-activities-center</loc>
   </url>
   <url>
     <loc>http://cem.ucmerced.edu/</loc>
@@ -88,19 +100,16 @@
     <loc>http://cem.ucmerced.edu/building-dashboards/solar-field</loc>
   </url>
   <url>
-    <loc>http://cem.ucmerced.edu/building-dashboards/yablokoff-wallace-dining-center</loc>
+    <loc>http://cem.ucmerced.edu/building-dashboards/gallo-recreation-center</loc>
   </url>
   <url>
-    <loc>http://cem.ucmerced.edu/room-management/office-scheduler</loc>
+    <loc>http://cem.ucmerced.edu/building-dashboards/yablokoff-wallace-dining-center</loc>
   </url>
   <url>
     <loc>http://cem.ucmerced.edu/requestroom</loc>
   </url>
   <url>
     <loc>http://cem.ucmerced.edu/projects</loc>
-  </url>
-  <url>
-    <loc>http://cem.ucmerced.edu/node/13</loc>
   </url>
   <url>
     <loc>http://cem.ucmerced.edu/contact-us</loc>

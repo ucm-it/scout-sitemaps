@@ -67,6 +67,9 @@
     <loc>https://catcard.ucmerced.edu/icatcard-web-services/ice</loc>
   </url>
   <url>
+    <loc>https://catcard.ucmerced.edu/services/appreciation-recognition</loc>
+  </url>
+  <url>
     <loc>https://catcard.ucmerced.edu/activate</loc>
   </url>
   <url>
@@ -103,13 +106,7 @@
     <loc>https://catcard.ucmerced.edu/contact-us</loc>
   </url>
   <url>
-    <loc>https://catcard.ucmerced.edu/services/appreciation-recognition</loc>
-  </url>
-  <url>
     <loc>https://catcard.ucmerced.edu/services/patron-lookup</loc>
-  </url>
-  <url>
-    <loc>http://catcard.ucmerced.edu/services/photo-selfie</loc>
   </url>
   <url>
     <loc>http://catcard.ucmerced.edu</loc>
@@ -190,6 +187,9 @@
     <loc>http://catcard.ucmerced.edu/services</loc>
   </url>
   <url>
+    <loc>http://catcard.ucmerced.edu/services/photo-selfie</loc>
+  </url>
+  <url>
     <loc>http://catcard.ucmerced.edu/MobileID</loc>
   </url>
   <url>
@@ -223,9 +223,9 @@
     <loc>http://catcard.ucmerced.edu/about-us</loc>
   </url>
   <url>
-    <loc>http://catcard.ucmerced.edu/contact-us</loc>
+    <loc>http://catcard.ucmerced.edu/rss.xml</loc>
   </url>
   <url>
-    <loc>http://catcard.ucmerced.edu/rss.xml</loc>
+    <loc>http://catcard.ucmerced.edu/contact-us</loc>
   </url>
 </urlset>

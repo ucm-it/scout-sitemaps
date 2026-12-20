@@ -52,10 +52,16 @@
     <loc>https://housing.ucmerced.edu/llc</loc>
   </url>
   <url>
+    <loc>https://housing.ucmerced.edu/llc-selection-process</loc>
+  </url>
+  <url>
     <loc>https://housing.ucmerced.edu/afro-terrace</loc>
   </url>
   <url>
     <loc>https://housing.ucmerced.edu/beyond-md-llc</loc>
+  </url>
+  <url>
+    <loc>https://housing.ucmerced.edu/bridges</loc>
   </url>
   <url>
     <loc>https://housing.ucmerced.edu/biz-entre</loc>
@@ -64,7 +70,13 @@
     <loc>https://housing.ucmerced.edu/carson-house-llc</loc>
   </url>
   <url>
+    <loc>https://housing.ucmerced.edu/future-teachers</loc>
+  </url>
+  <url>
     <loc>https://housing.ucmerced.edu/international-llc</loc>
+  </url>
+  <url>
+    <loc>https://housing.ucmerced.edu/investments-and-finance</loc>
   </url>
   <url>
     <loc>https://housing.ucmerced.edu/next-gen-health-professionals</loc>
@@ -77,6 +89,9 @@
   </url>
   <url>
     <loc>https://housing.ucmerced.edu/university-honors-program-llc</loc>
+  </url>
+  <url>
+    <loc>https://housing.ucmerced.edu/uroc-ssha-cirp</loc>
   </url>
   <url>
     <loc>https://housing.ucmerced.edu/off-campus</loc>
@@ -163,10 +178,16 @@
     <loc>http://housing.ucmerced.edu/llc</loc>
   </url>
   <url>
+    <loc>http://housing.ucmerced.edu/llc-selection-process</loc>
+  </url>
+  <url>
     <loc>http://housing.ucmerced.edu/afro-terrace</loc>
   </url>
   <url>
     <loc>http://housing.ucmerced.edu/beyond-md-llc</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/bridges</loc>
   </url>
   <url>
     <loc>http://housing.ucmerced.edu/biz-entre</loc>
@@ -175,7 +196,13 @@
     <loc>http://housing.ucmerced.edu/carson-house-llc</loc>
   </url>
   <url>
+    <loc>http://housing.ucmerced.edu/future-teachers</loc>
+  </url>
+  <url>
     <loc>http://housing.ucmerced.edu/international-llc</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/investments-and-finance</loc>
   </url>
   <url>
     <loc>http://housing.ucmerced.edu/next-gen-health-professionals</loc>
@@ -188,6 +215,9 @@
   </url>
   <url>
     <loc>http://housing.ucmerced.edu/university-honors-program-llc</loc>
+  </url>
+  <url>
+    <loc>http://housing.ucmerced.edu/uroc-ssha-cirp</loc>
   </url>
   <url>
     <loc>http://housing.ucmerced.edu/housing/services-amenities</loc>
